@@ -1,8 +1,11 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1058** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1057** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Chef / Cheffe de projet d'affaires d'ingénierie industrielle](202611284e81.md)**  
+    :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
 
 - **[1 Enseignement suppléant occasionnel - Groupe Scolaire Atitu](20261127d95b.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
@@ -86,9 +89,6 @@ Accédez aux **1058** offres d'emploi actuellement actives sur le territoire.
     :material-domain: *SOCIETE MUTUALISTE DES FONCTIONNAIRES ET AGENTS DES SERVICES PUBLICS* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
 
 - **[Manoeuvre travaux publics (Emploi-vacances)](202611234781.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[2 Assistants bibliothécaires  (Emploi Vacances)](20261123c9ef.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 - **[1 Assistant administratif (Emploi Vacances)](202611225428.md)**  
