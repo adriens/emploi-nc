@@ -1,8 +1,11 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1057** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1058** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Assistant administratif / Assistante administrative](20261129e399.md)**  
+    :material-domain: *NOUMEA RADIO JOCKER 2000* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 - **[Chef / Cheffe de projet d'affaires d'ingénierie industrielle](202611284e81.md)**  
     :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
@@ -90,9 +93,6 @@ Accédez aux **1057** offres d'emploi actuellement actives sur le territoire.
 
 - **[Manoeuvre travaux publics (Emploi-vacances)](202611234781.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Assistant administratif (Emploi Vacances)](202611225428.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
 
 
 
