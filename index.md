@@ -1,8 +1,35 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1058** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1068** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Assistant administratif / Assistante administrative](202611302d26.md)**  
+    :material-domain: *ELEX NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Matelot de la marine marchande](202611302915.md)**  
+    :material-domain: *SUDILES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Coiffeur / Coiffeuse mixte](20261130f71e.md)**  
+    :material-domain: *LOOK HAIR* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Dératiseur désinfecteur / Dératiseuse désinfectrice](20261130eb8b.md)**  
+    :material-domain: *D.N.I. DESINSECTISATION* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
+
+- **[Ouvrier / Ouvriére paysagiste](202611300490.md)**  
+    :material-domain: *LES JARDINS DU SUD* | :material-file-document-outline: nan | :material-map-marker-outline: DUMBEA
+
+- **[Instrumentiste](202611292fb2.md)**  
+    :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Auxiliaire de Vie](202611295e74.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[Comptable d'entreprise](202611298c44.md)**  
+    :material-domain: *TECHNOLOGY SHARED SERVICES PACIFIQUE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Employé / Employée de rayon](202611294662.md)**  
+    :material-domain: *SMDI SERVICES* | :material-file-document-outline: CDD | :material-map-marker-outline: MONT-DORE
 
 - **[Assistant administratif / Assistante administrative](20261129e399.md)**  
     :material-domain: *NOUMEA RADIO JOCKER 2000* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
@@ -10,7 +37,7 @@ Accédez aux **1058** offres d'emploi actuellement actives sur le territoire.
 - **[Chef / Cheffe de projet d'affaires d'ingénierie industrielle](202611284e81.md)**  
     :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
 
-- **[1 Enseignement suppléant occasionnel - Groupe Scolaire Atitu](20261127d95b.md)**  
+- **[1 Enseignant suppléant occasionnel - Groupe Scolaire Atitu](20261127d95b.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 - **[Chef / Cheffe de service d'entretien et de maintenance industrielle](20261127b59b.md)**  
@@ -66,33 +93,6 @@ Accédez aux **1058** offres d'emploi actuellement actives sur le territoire.
 
 - **[Technicien / Technicienne de maintenance industrielle polyvalente](202611244c77.md)**  
     :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Assistant administratif / Assistante administrative](20261124651d.md)**  
-    :material-domain: *POLE MULTI SERVICES* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: KONE
-
-- **[1 Enseignant suppléant annualisé LCK 2027 (Ajié) - 153/2026 du 24/11/2026](202611247222.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Professeur d'arts plastiques (H/F)](202611244e0f.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Enseignant suppléant annualisé LCK Nêlêmwa - POUM](202611245965.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Ambulancier (H/F)](20261124b3ee.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Chargé / Chargée d'affaires en industrie](202611239098.md)**  
-    :material-domain: *PROSELECT* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Héte / Hétesse d'accueil standardiste](20261123d9d6.md)**  
-    :material-domain: *LA MAISON DE L'ASSURANCE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Agent administratif / Agente administrative back-office marché](202611236289.md)**  
-    :material-domain: *SOCIETE MUTUALISTE DES FONCTIONNAIRES ET AGENTS DES SERVICES PUBLICS* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
-
-- **[Manoeuvre travaux publics (Emploi-vacances)](202611234781.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 
 
