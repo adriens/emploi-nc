@@ -1,8 +1,38 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1068** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1076** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Assistant / Assistante des ventes](20261202003e.md)**  
+    :material-domain: *SOCIETE D'EXPLOITATION DUCOS QUINCAILLERIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Formateur / Formatrice d'adultes](2026120167d9.md)**  
+    :material-domain: *ILEARN* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[2 Agents d'entretien polyvalents - Emploi vacances - (H/F)](202612019fd8.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Agent d'accueil et d'information jeunesse - PIJ - Emploi vacances- (H/F)](202612013b48.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Agent administratif polyvalent - Emploi vacances - (H/F)](2026120107a4.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Expert / Experte systéme et réseaux](20261201e772.md)**  
+    :material-domain: *TECHNOLOGY SHARED SERVICES PACIFIQUE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Conservateur / Conservatrice de musée](202612013231.md)**  
+    :material-domain: *MUSEE MARITIME DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Commercial / Commerciale en publicité auprés des entreprises](202612016963.md)**  
+    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Responsable service clients](202611305a1d.md)**  
+    :material-domain: *SOCIETE D'EXPLOITATION DE DISTRIBUTION BUREAUTIQUE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Electricien / Electricienne réseaux](2026113094c9.md)**  
+    :material-domain: *ATELIER RENOVATION* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Assistant administratif / Assistante administrative](202611302d26.md)**  
     :material-domain: *ELEX NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
@@ -24,9 +54,6 @@ Accédez aux **1068** offres d'emploi actuellement actives sur le territoire.
 
 - **[Auxiliaire de Vie](202611295e74.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[Comptable d'entreprise](202611298c44.md)**  
-    :material-domain: *TECHNOLOGY SHARED SERVICES PACIFIQUE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Employé / Employée de rayon](202611294662.md)**  
     :material-domain: *SMDI SERVICES* | :material-file-document-outline: CDD | :material-map-marker-outline: MONT-DORE
@@ -61,38 +88,11 @@ Accédez aux **1068** offres d'emploi actuellement actives sur le territoire.
 - **[Opticien-lunetier / Opticienne-lunetiére](202611261c46.md)**  
     :material-domain: *PACIFIQUE VISION* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
-- **[Chargé de contact clientèle de soutien](202611263f49.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
 - **[Assistant / Assistante de cabinet comptable](20261126f8e4.md)**  
     :material-domain: *LAGARDE EXPERTISE ET CONSEIL* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Manoeuvre travaux publics](20261126c706.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Pharmacien / Pharmacienne en officine](202611269ead.md)**  
-    :material-domain: *PHARMACIE DE DUMBEA* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
-
-- **[Préparateur / Préparatrice en pharmacie d'officine](202611265882.md)**  
-    :material-domain: *PHARMACIE DE DUMBEA* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
-
-- **[Attaché technico-commercial / Attachée technico-commerciale](202611266c11.md)**  
-    :material-domain: *CIPAC SERVICES* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[1 Enseignant de Basse MAA](202611259f26.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Enseignant de Guitare MAA](20261125ec72.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Assistant / Assistante maétre d'hétel](2026112521d9.md)**  
-    :material-domain: *BEACH VATA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[1 Infirmier de santé du travail (basé à Koné)](202611250f2a.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[Technicien / Technicienne de maintenance industrielle polyvalente](202611244c77.md)**  
-    :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
