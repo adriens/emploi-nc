@@ -1,8 +1,35 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1082** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1089** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Responsable de magasin](202612041411.md)**  
+    :material-domain: *KIM MARCHÉ* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[1 Enseignant suppléant annualisé - N°6060/159/2026 /DEFIJ/GRH/AL/JN/CC](202612046be7.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Analyste biologie/microbiologie en industrie](202612045b19.md)**  
+    :material-domain: *AGROCONTROL* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Mécanicien / Mécanicienne de chantier](202612046939.md)**  
+    :material-domain: *SOCIETE CALEDONIENNE DES TRACTEURS* | :material-file-document-outline: CDI | :material-map-marker-outline: PAITA
+
+- **[Boucher-charcutier / Bouchére-charcutiére](202612046540.md)**  
+    :material-domain: *SOCIETE HOUDIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[2 Employés polyvalents (Emploi-vacances)](20261203aaf0.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
+
+- **[1 Assistant administratif et logistique (Emploi Vacances)](20261203e9df.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
+
+- **[1 Assistant technique de terrain (Emploi vacances)](20261203e1d9.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
+
+- **[Agent / Agente d'accueil](202612030aaa.md)**  
+    :material-domain: *CENTRE COMMUNAL D'ACTION SOCIALE VILLE  DE NOUMEA* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Instituteur / Institutrice](20261203f3ec.md)**  
     :material-domain: *COMMUNAUTE DES ALLIANCES SCOLAIRES ET EDUCATIVES DE BWAKADRA* | :material-file-document-outline: CDD | :material-map-marker-outline: KAALA-GOMEN
@@ -64,35 +91,8 @@ Accédez aux **1082** offres d'emploi actuellement actives sur le territoire.
 - **[Coiffeur / Coiffeuse mixte](20261130f71e.md)**  
     :material-domain: *LOOK HAIR* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
-- **[Dératiseur désinfecteur / Dératiseuse désinfectrice](20261130eb8b.md)**  
-    :material-domain: *D.N.I. DESINSECTISATION* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
-
 - **[Ouvrier / Ouvriére paysagiste](202611300490.md)**  
     :material-domain: *LES JARDINS DU SUD* | :material-file-document-outline: nan | :material-map-marker-outline: DUMBEA
-
-- **[Instrumentiste](202611292fb2.md)**  
-    :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Auxiliaire de Vie](202611295e74.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[Assistant administratif / Assistante administrative](20261129e399.md)**  
-    :material-domain: *NOUMEA RADIO JOCKER 2000* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Chef / Cheffe de projet d'affaires d'ingénierie industrielle](202611284e81.md)**  
-    :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
-
-- **[Chef / Cheffe de service d'entretien et de maintenance industrielle](20261127b59b.md)**  
-    :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
-
-- **[Assistant / Assistante qualité en industrie](2026112716b5.md)**  
-    :material-domain: *SARL ATOUT PLUS GROUPE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Coordinateur / Coordinatrice transit en import - export](202611264382.md)**  
-    :material-domain: *OTO DIS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Secrétaire polyvalent / Secrétaire polyvalente](20261126d9cb.md)**  
-    :material-domain: *RECYCAL SARL* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 
 
