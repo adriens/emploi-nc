@@ -1,6 +1,6 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1089** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1088** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
 
