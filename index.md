@@ -1,8 +1,29 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1088** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1093** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Consultant / Consultante en organisation et management](20261207f25b.md)**  
+    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Manager de centre-ville](202612078820.md)**  
+    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Dessinateur / Dessinatrice d'études en électricité](202612076c4e.md)**  
+    :material-domain: *NEODEL* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Employé polyvalent / Employée polyvalente de restauration](20261207780a.md)**  
+    :material-domain: *NGUYEN THI LAN Sp (usage TRAN DUC SON)* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Technicien électrotechnicien / Technicienne électrotechnicienne en installation industrielle](20261207fdcd.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[Second boucher / Seconde bouchére](202612076147.md)**  
+    :material-domain: *LOKANA* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
+
+- **[Technicien applicateur / Technicienne applicatrice hygiéniste](20261206bc45.md)**  
+    :material-domain: *LA MILLAVOISE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 - **[Responsable de magasin](202612041411.md)**  
     :material-domain: *KIM MARCHÉ* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
@@ -72,27 +93,6 @@ Accédez aux **1088** offres d'emploi actuellement actives sur le territoire.
 
 - **[Conservateur / Conservatrice de musée](202612013231.md)**  
     :material-domain: *MUSEE MARITIME DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Commercial / Commerciale en publicité auprés des entreprises](202612016963.md)**  
-    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Responsable service clients](202611305a1d.md)**  
-    :material-domain: *SOCIETE D'EXPLOITATION DE DISTRIBUTION BUREAUTIQUE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Electricien / Electricienne réseaux](2026113094c9.md)**  
-    :material-domain: *ATELIER RENOVATION* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Assistant administratif / Assistante administrative](202611302d26.md)**  
-    :material-domain: *ELEX NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Matelot de la marine marchande](202611302915.md)**  
-    :material-domain: *SUDILES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Coiffeur / Coiffeuse mixte](20261130f71e.md)**  
-    :material-domain: *LOOK HAIR* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Ouvrier / Ouvriére paysagiste](202611300490.md)**  
-    :material-domain: *LES JARDINS DU SUD* | :material-file-document-outline: nan | :material-map-marker-outline: DUMBEA
 
 
 
