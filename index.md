@@ -1,8 +1,23 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1093** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1098** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[1 Enseignant suppléant annualisé - N°6060/160/2026 /DEFIJ/GRH/AL/JN/CC](2026120825fe.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Volontaire service civique en communication (Public 18 à 25 ans)](202612081442.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Enseignant(e) de Cuivres, Vents](20261208bf06.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Enseignant(e) de Chant Musiques Actuelles](20261208787f.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Agent / Agente d'enquétes](20261207dfdb.md)**  
+    :material-domain: *I-SCOPE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Consultant / Consultante en organisation et management](20261207f25b.md)**  
     :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -78,21 +93,6 @@ Accédez aux **1093** offres d'emploi actuellement actives sur le territoire.
 
 - **[Formateur / Formatrice d'adultes](2026120167d9.md)**  
     :material-domain: *ILEARN* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[2 Agents d'entretien polyvalents - Emploi vacances - (H/F)](202612019fd8.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
-
-- **[1 Agent d'accueil et d'information jeunesse - PIJ - Emploi vacances- (H/F)](202612013b48.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
-
-- **[1 Agent administratif polyvalent - Emploi vacances - (H/F)](2026120107a4.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
-
-- **[Expert / Experte systéme et réseaux](20261201e772.md)**  
-    :material-domain: *TECHNOLOGY SHARED SERVICES PACIFIQUE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Conservateur / Conservatrice de musée](202612013231.md)**  
-    :material-domain: *MUSEE MARITIME DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
