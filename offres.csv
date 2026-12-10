@@ -1,4 +1,55 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+20261209deba,Mécanicien / Mécanicienne d'entretien industriel,1,ACTIVE,I1310,2027-01-01 00:00:00.000+11:00,NOUMEA,INTERIM,0,0,0,false,,false,false,false,2026-12-09 13:40:33.595+11:00,2026-12-09 13:40:33.595+11:00,"CAP/BEP ou BAC de type Maintenance, MEI, MSMA","**Profil requis : **
+
+Vous êtes titulaire :
+- d’un BAC de type Maintenance, MEI, MSMA ou équivalent avec 8 ans d’expérience professionnelle dans le domaine, 
+Ou 
+- d’un CAP / BEP de type Maintenance, MEI, MSMA ou équivalent avec 12 ans d’expérience professionnelle dans le domaine,
+
+ Vous disposez des compétences suivantes :
+Bonnes connaissances techniques en Mécanique Installations Fixes, 
+Sens des responsabilité et Autonome, 
+Rigueur, exemplarité, capacité à travailler en équipe, bonne condition physique,
+Respect de la sécurité au travail.
+
+**Vos missions principales : **
+
+Assurer les tâches mécaniques de maintenance préventives et correctives en sécurité",,,,,6acfc770-e2f8-4a3d-b2b9-89bb881d245c,0050054009,STE LE NICKEL - SLN SA,SA A CONSEIL D'ADMINISTRATION (S.A.I.),SLN,NOUMEA,2 rue Philogène Laland Desjardins Doniambo,,319.0,
+202612090793,1 Professeur d'Éducation Physique et Sportive (H/F),1,ACTIVE,K2107,2027-02-15 11:00:00.000+11:00,PONERIHOUEN,CDD,0,0,0,false,6,false,true,false,2026-12-09 12:53:07.945+11:00,2026-12-09 12:53:07.945+11:00,,"<b>1 Professeur d’Éducation Physique et Sportive (H/F)</b>, sera chargé d’animer et gérer des classes en toute sécurité ; concevoir un enseignement différencié qui permet à chacun de construire des compétences pour atteindre les attendus de fin de cycle des programmes ; concevoir et mettre en œuvre des situations d’apprentissage ou d’enseignement dans le cadre des programmes nationaux ; concevoir et mettre en œuvre des modalités d’évaluation des acquis des élèves ; assurer un suivi personnalisé des élèves en lien avec les familles et participer à leur projet d’orientation ; animer l’association sportive ; participer au travail de l’équipe des enseignants d’EPS ; faire acquérir de façon différenciée des compétences incluant des capacités, des attitudes et des savoir-faire. Bac +2 ou Licence STAPS souhaité avec expérience souhaitée. Capacité à enseigner la discipline à un groupe d’élèves. Permis B souhaité. Logement non fourni. CDD à temps partiel. Lieu de travail : Ponérihouen (Mou)",,recrutement@cap-emploi.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers du CAP Emploi à l'adresse suivante : <a href=""mailto:recrutement@cap-emploi.nc?subject=Offre%20ODE%20%23147919%20-%201%20Professeur%20d%27%C3%89ducation%20Physique%20et%20Sportive%20%28H%2FF%29"">recrutement@cap-emploi.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,K2107,410.0,MOINS_1_AN
+20261209fe65,Comptable spécialisé / Comptable spécialisée paie,1,ACTIVE,M1203,2027-01-11 00:00:00.000+11:00,,CDI,0,0,0,false,5,false,false,false,2026-12-09 11:11:37.143+11:00,2026-12-09 11:11:37.143+11:00,,,,,,,56793e6d-082c-48bf-8459-7835f7e05799,0572370001,COURTE ET FILS,SOCIETE A RESPONSABILITE LIMITEE (SARL),COURTE ET FILS,NOUMEA,6 rue Jean Chalier PK 4,,460.0,
+202612082ff2,Pilote d'hélicoptére,1,ACTIVE,N2102,2027-01-01 00:00:00.000+11:00,NOUMEA,CDD,45,0,0,true,4,true,false,false,2026-12-09 10:19:47.357+11:00,2026-12-09 10:19:47.357+11:00,"QT AS350, 3000 H, B3 2500 LARGAGES HBE CEMPN VALIDE","Personne à contacter
+RDOV 73 53 00
+henry.lebouil@helicocean.nc",,,,,852fcc64-ae03-4de2-ad95-b85b86758f57,0926964001,HELICOCEAN,SOCIETE A RESPONSABILITE LIMITEE (SARL),HELICOCEAN,NOUMEA,130 rue Roger Gervolino Aérodrome,,511.0,
+202612080d27,Secrétaire polyvalent / Secrétaire polyvalente,1,ACTIVE,M1607,2027-01-11 00:00:00.000+11:00,YATE,CDD,0,-1,0,false,4,true,false,false,2026-12-09 09:57:31.333+11:00,2026-12-09 09:57:31.333+11:00,,,,,,,307b718d-0746-4879-a5ca-7a1e64b2b06c,1037795001,MGN SERVICES,SOCIETE A RESPONSABILITE LIMITEE (SARL),MGN SERVICES,YATE,Goro Usine de VALE Base vie,,480.0,DE_3_A_5_ANS
+202612085c52,Technicien / Technicienne de maintenance en électronique,1,ACTIVE,I1305,2026-12-09 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,true,,false,false,false,2026-12-09 09:12:16.780+11:00,2026-12-09 09:12:16.780+11:00,ELECTRONIQUE / ELECTRO TECHNIQUE,"La société Electro Porte, leader dans le marché de la fabrication et de la maintenance des portes automatiques renforce ses équipes et recrute un :
+
+          UN TECHNICIEN ELECTRONIQUE (H/F)
+
+Au quotidien, vous assurez une tournée de maintenance sur un parc varié de portes automatiques :
+Missions principales :
+	Maintenance préventive et curative sur des systèmes de portes automatiques ;
+	Identifier les composants et les pièces défectueuses ;
+	Réaliser les réglages de mise au point de l'équipement et contrôler son fonctionnement ;
+	Participer à la pose du matériel Electro porte ;
+	Planifier une opération de maintenance ;
+	Fabrication des produits Electro porte ;
+	Déplacements à prévoir sur l’ensemble du territoire et les îles ;
+	Assurer un reporting régulier et transparent auprès de sa hiérarchie
+	Possibilité d’astreinte le week-end et jours fériés 
+
+Votre profil :
+	Niveau CAP Bac à Bac+2
+	Expérience d’au moins 2 ans dans le domaine de l’électricité, de l’automatisme, de l’électrotechnique ou de la maintenance
+	Permis B obligatoire
+	Sens du relationnel et du service Client
+	Autonome et organisé
+
+Nous vous proposons :
+	Contrat : CDI à temps complet
+	Rémunération en fonction du profil 
+	Véhicule de service
+
+Envoyez CV, lettre de motivation et prétentions salariales à : secretariat@electroporte.nc",,,,,142a25b5-1f2b-4166-9f6f-279ac2423c1f,0803205001,ELECTRO PORTE,SOCIETE A RESPONSABILITE LIMITEE (SARL),ELECTRO PORTE,NOUMEA,21 rue Fernand Forest Zone Industrielle de Ducos,,314.0,ENTRE_1_ET_2_ANS
 2026120825fe,1 Enseignant suppléant annualisé - N°6060/160/2026 /DEFIJ/GRH/AL/JN/CC,1,ACTIVE,K2106,2027-02-12 11:00:00.000+11:00,TOUHO,CDD,0,0,0,false,4,false,true,false,2026-12-08 15:41:19.079+11:00,2026-12-08 15:41:19.079+11:00,,"<b>1 Enseignant suppléant annualisé – 2027 (H/F)</b>; sera chargé d'assurer l'enseignement et l'éducation des élèves des écoles maternelles et élémentaires, de mettre en œuvre les programmes scolaires de Nouvelle-Calédonie et de préparer et conduire les séances d'apprentissage dans les différents domaines enseignés. Assure le suivi individuel des élèves, évaluer leurs acquis, contribuer à leur développement et veiller à leur sécurité physique et psycho-affective. Participe à la programmation des apprentissages, aux réunions institutionnelles et au travail en équipe avec les enseignants. Bonne connaissance des programmes de l'enseignement primaire de Nouvelle-Calédonie. Maîtrise du français à l'oral et à l'écrit. Capacité à organiser et à conduire des séances pédagogiques, à évaluer les apprentissages et à assurer le suivi des élèves. Baccalauréat général, professionnel, technologique ou licence. Expérience dans l'enseignement primaire obligatoire. Maîtrise des outils informatiques. Disponibilité, faculté d'adaptation, rigueur, sens de l'écoute et de la pédagogie. Respect d'autrui, esprit d'équipe, engagement professionnel et maîtrise de ses émotions.  CDD à plein temps. Logement : non fourni. Lieu de travail : Touho.",,recrutement@cap-emploi.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers du CAP Emploi à l'adresse suivante : <a href=""mailto:recrutement@cap-emploi.nc?subject=Offre%20ODE%20%23147916%20-%201%20Enseignant%20suppl%C3%A9ant%20annualis%C3%A9%20-%20N%C2%B06060%2F160%2F2026%20%2FDEFIJ%2FGRH%2FAL%2FJN%2FCC"">recrutement@cap-emploi.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,K2106,409.0,ENTRE_1_ET_2_ANS
 202612081442,1 Volontaire service civique en communication (Public 18 à 25 ans),1,ACTIVE,E1103,2027-01-11 11:00:00.000+11:00,KOUMAC,CDD,0,8,0,false,4,false,true,false,2026-12-08 15:20:44.803+11:00,2026-12-08 15:34:24.182+11:00,,"<b> 1 Volontaire service civique en communication(H/F) Public 18 à 25 ans</b>, sous la responsabilité du service état-major ,  le volontaire aura pour mission d’appuyer le chargé de communication dans ses activités ; prendre des photos et réaliser des vidéos lors des cérémonies et des événements organisés par le RSMA-NC ; effectuer le montage de photos et de vidéos; rédiger des articles et des contenus de communication; animer les réseaux sociaux et le site internet du RSMA-NC; participer à l’organisation des événements. Bac ou Bac +2  souhaité; débutant accepté. Compétences en rédaction et en montage vidéo requises. Faire  preuve de dynamisme, d’autonomie et de maîtrise de soi, d’adaptabilité et d’un bon relationnel. Être à l’écoute et communiquer avec aisance . Permis B souhaité. Logement non fourni. CDD 8 mois à temps partiel. Lieu de travail : Koumac.",,recrutement@cap-emploi.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers du CAP Emploi à l'adresse suivante : <a href=""mailto:recrutement@cap-emploi.nc?subject=Offre%20ODE%20%23147915%20-%201%20Volontaire%20service%20civique%20en%20communication%20%28Public%2018%20%C3%A0%2025%20ans%29%20%28r%C3%A9f.%20Guichet%20202612081442%29"">recrutement@cap-emploi.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,E1103,121.0,NON_EXIGE
 20261208bf06,"1 Enseignant(e) de Cuivres, Vents",1,ACTIVE,K2105,2027-02-15 11:00:00.000+11:00,KONE,CDD,0,0,0,false,6,false,true,false,2026-12-08 13:35:08.321+11:00,2026-12-08 13:36:44.997+11:00,,"<b>1 Enseignant(e) de Cuivres, Vents (H/F) </b>, sera chargé de l’enseignement du saxophone, de la trompette, du trombone, du tuba, interventions en OAE, notamment sur les antennes de Koné et Poya ; cours individuels, collectifs et ateliers. Diplôme Universitaire de Musicien Intervenant (DUMI) ou équivalent. Connaissances du réseau artistique local. Expérience de l’enseignement individuel et de la pratique collective. Expérience professionnelle de la pédagogie fondamentale. Pédagogue et méthodique. Goût et compétences pour le travail en équipe. Très grande rigueur, disponibilité et motivation pour les répétitions de la pratique collective. Qualités artistiques, culture musicale. CDD à temps partiel, 12h hebdomadaires. Lieu de travail : Nouvelle-Calédonie.",,recrutement@cap-emploi.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers du CAP Emploi à l'adresse suivante : <a href=""mailto:recrutement@cap-emploi.nc?subject=Offre%20ODE%20%23147910%20-%201%20Enseignant%28e%29%20de%20Cuivres%2C%20Vents%20%28r%C3%A9f.%20Guichet%2020261208bf06%29"">recrutement@cap-emploi.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,K2105,408.0,ENTRE_1_ET_2_ANS
@@ -268,26 +319,6 @@ Votre profil
 Nous vous offrons un poste clé au sein d'un groupe en développement, en lien direct avec la Direction.
 
 Candidatures : CV et lettre de motivation à drh@sedq.nc, référence ""Assistant(e) des ventes""",,,,,d75654db-2eff-4ef6-ba1e-13e7fd005f13,0441998001,SOCIETE D'EXPLOITATION DUCOS QUINCAILLERIE,SOCIETE PAR ACTIONS SIMPLIFIEE (SAS),SOCIETE D'EXPLOITATION DUCOS QUINCAILLERIE,NOUMEA,14 rue Ampère Zone industrielle de Ducos,,403074.0,DE_3_A_5_ANS
-20261202f60d,Conseiller / Conseillére clientéle en assurances,1,ACTIVE,C1102,2027-01-18 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,true,5,true,false,false,2026-12-02 15:47:48.401+11:00,2026-12-02 15:47:48.401+11:00,,"Le poste
-
-Rattaché(e) directement au gérant, vous aurez pour missions :
-•	La participation aux bilans patrimoniaux, après une formation interne.
-Les missions évolueront vers le conseil en gestion de patrimoine une fois la certification AMF obtenue.
-
-Profil recherché
-•	Expérience significative en banque ou en assurance, en relation clientèle.
-•	Bonne connaissance des produits d’épargne et d’assurance, notamment l’assurance    vie et l’assurance emprunteur.
-•	Rigueur, sens du service, discrétion et autonomie dans l’organisation de votre travail.
-•	Aisance avec les outils numériques.
-•	Certification AMF appréciée.
-
-Conditions
-•	Contrat à durée indéterminée à temps partiel : 19 h 30 par semaine 
-•	Lieu de travail : Nouméa, en télétravail dans un premier temps.
-•	Rémunération : fixe et part variable sur la clientèle suivie, selon profil.
-
-Candidature
-CV et lettre de motivation à adresser à direction@patrionis.nc.",,,,,903ab1c9-d6e4-4e2e-b947-80afd485ac72,1645811001,PATRIONIS CONSEILS,SOCIETE A RESPONSABILITE LIMITEE (SARL),PATRIONIS CONSEILS,NOUMEA,8 rue Adolphe Barrau Artillerie Appt F4A,,56.0,AU_MOINS_5_ANS
 2026120167d9,Formateur / Formatrice d'adultes,1,ACTIVE,K2111,2027-02-01 00:00:00.000+11:00,NOUMEA,CDD,0,0,1,false,5,true,false,false,2026-12-02 10:48:55.724+11:00,2026-12-02 10:48:55.724+11:00,,"iLearn est un organisme de formation à Nouméa, spécialisé en IA, e-learning et transformation digitale. Nous cherchons un·e développeur·se pour nous rejoindre début février 2027. Vous serez formé·e à notre métier pour animer nos formations en IA auprès des entreprises et administrations du territoire, et vous interviendrez en soutien sur nos projets de développement.
 
 
@@ -732,24 +763,6 @@ Amélioration continue et retours d’expérience
 QHSE
 	Veiller au respect strict des réglementations en vigueur en matière de sécurité et d’environnement.
 	Former et sensibiliser les équipes aux bonnes pratiques de sécurité.",,,,,6cdc135e-f505-4aa7-8c74-3463195cbdc4,1327352001,EASY SKILL,SOCIETE PAR ACTIONS SIMPLIFIEE (SAS),EASY SKILL,NOUMEA,24 rue de la République Centre Ville,,305.0,AU_MOINS_5_ANS
-2026112716b5,Assistant / Assistante qualité en industrie,1,ACTIVE,H1528,2027-02-15 00:00:00.000+11:00,NOUMEA,CDD,0,4,0,true,5,false,false,false,2026-11-27 11:53:57.572+11:00,2026-11-27 11:53:57.572+11:00,BTS Assistant manager,"ATOUT PLUS GROUPE recherche un(e) Assistant(e) Qualité H/F pour un poste en CDD à temps complet (39 h/semaine), basé à Nouméa.
-
-Nous recherchons une personne :
-• Titulaire au minimum d'un BTS assistant de gestion / assistant manager
-• Ayant une expérience (exigée) dans le domaine de la qualité
-• Dotée d'un bon esprit de synthèse et de qualités rédactionnelles
-• Faisant preuve d'initiative et d'autonomie
-• Maîtrisant les outils bureautiques : Word, Excel et PowerPoint
-
-Missions principales :
-• Seconder le coordinateur qualité et gestion des risques
-• Suivre et analyser les événements indésirables
-• Organiser et réaliser les audits internes
-• Rédiger et mettre à jour la documentation qualité
-• Préparer les certifications et assurer le suivi des indicateurs
-• Appuyer les équipes et assurer le relais en hygiène
-
-Candidature uniquement par mail : rh@atoutplus.nc",,,,,8f3aab42-673b-484f-bfbd-6c06a5401eed,0994384001,SARL ATOUT PLUS GROUPE,SOCIETE A RESPONSABILITE LIMITEE (SARL),SARL ATOUT PLUS GROUPE,NOUMEA,35 rue Eugène Porcheron Quartier Latin,,509786.0,
 202611264382,Coordinateur / Coordinatrice transit en import - export,1,ACTIVE,N1204,2026-11-28 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,true,5,false,false,false,2026-11-27 10:02:33.523+11:00,2026-11-27 10:02:33.523+11:00,,"**Descriptif du poste**
 Au sein du Groupe, OTODIS est spécialisée dans la distribution de pièces détachées, batteries, lubrifiants et accessoires automobiles. Implantée à Ducos, Bourail et Koné, la société accompagne les professionnels et les particuliers à travers une large gamme de produits et de marques reconnues. Pour accompagner son activité et assurer le suivi de ses opérations internationales, OTODIS recherche un:
 
