@@ -1,8 +1,26 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1098** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1102** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Mécanicien / Mécanicienne d'entretien industriel](20261209deba.md)**  
+    :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: INTERIM | :material-map-marker-outline: NOUMEA
+
+- **[1 Professeur d'Éducation Physique et Sportive (H/F)](202612090793.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Comptable spécialisé / Comptable spécialisée paie](20261209fe65.md)**  
+    :material-domain: *COURTE ET FILS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Pilote d'hélicoptére](202612082ff2.md)**  
+    :material-domain: *HELICOCEAN* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Secrétaire polyvalent / Secrétaire polyvalente](202612080d27.md)**  
+    :material-domain: *MGN SERVICES* | :material-file-document-outline: CDD | :material-map-marker-outline: YATE
+
+- **[Technicien / Technicienne de maintenance en électronique](202612085c52.md)**  
+    :material-domain: *ELECTRO PORTE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 - **[1 Enseignant suppléant annualisé - N°6060/160/2026 /DEFIJ/GRH/AL/JN/CC](2026120825fe.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
@@ -75,24 +93,6 @@ Accédez aux **1098** offres d'emploi actuellement actives sur le territoire.
 
 - **[Capitaine marine marchande](20261203a7d0.md)**  
     :material-domain: *SUDILES* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Ingénieur / Ingénieure data scientist](202612020cac.md)**  
-    :material-domain: *GENCO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Animateur / Animatrice d'activités périscolaires](20261202dee4.md)**  
-    :material-domain: *LES PETITES MAINS* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
-
-- **[Magasinier / Magasiniére cariste](202612027885.md)**  
-    :material-domain: *FRIGODOM NC* | :material-file-document-outline: CDD | :material-map-marker-outline: PAITA
-
-- **[Assistant / Assistante des ventes](20261202003e.md)**  
-    :material-domain: *SOCIETE D'EXPLOITATION DUCOS QUINCAILLERIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Conseiller / Conseillére clientéle en assurances](20261202f60d.md)**  
-    :material-domain: *PATRIONIS CONSEILS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Formateur / Formatrice d'adultes](2026120167d9.md)**  
-    :material-domain: *ILEARN* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 
 
