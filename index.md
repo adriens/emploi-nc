@@ -1,8 +1,29 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1102** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1106** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Responsable d'équipe de production de services](20261210af97.md)**  
+    :material-domain: *BUREAU VERITAS SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[1 Conseiller de clientèle professionnels confirmé](20261210555b.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[1 Technicien / Technicienne arboricole](202612101f7f.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[Ingénieur / Ingénieure en génie thermique](202612104e9d.md)**  
+    :material-domain: *ELIO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Ingénieur / Ingénieure en efficacité énergétique](202612108417.md)**  
+    :material-domain: *ELIO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Magasinier / Magasiniére gestionnaire de stocks](202612105c0a.md)**  
+    :material-domain: *TECHNIC INDUSTRIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Agent / Agente de transit maritime](20261209cd55.md)**  
+    :material-domain: *GEODIS FF NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Mécanicien / Mécanicienne d'entretien industriel](20261209deba.md)**  
     :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: INTERIM | :material-map-marker-outline: NOUMEA
@@ -72,27 +93,6 @@ Accédez aux **1102** offres d'emploi actuellement actives sur le territoire.
 
 - **[Boucher-charcutier / Bouchére-charcutiére](202612046540.md)**  
     :material-domain: *SOCIETE HOUDIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[2 Employés polyvalents (Emploi-vacances)](20261203aaf0.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
-
-- **[1 Assistant administratif et logistique (Emploi Vacances)](20261203e9df.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
-
-- **[1 Assistant technique de terrain (Emploi vacances)](20261203e1d9.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CONTRAT AIDE | :material-map-marker-outline: nan
-
-- **[Agent / Agente d'accueil](202612030aaa.md)**  
-    :material-domain: *CENTRE COMMUNAL D'ACTION SOCIALE VILLE  DE NOUMEA* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Instituteur / Institutrice](20261203f3ec.md)**  
-    :material-domain: *COMMUNAUTE DES ALLIANCES SCOLAIRES ET EDUCATIVES DE BWAKADRA* | :material-file-document-outline: CDD | :material-map-marker-outline: KAALA-GOMEN
-
-- **[Technicien / Technicienne de surface](20261203bd8f.md)**  
-    :material-domain: *GAUTHIER Charlotte, Lucie* | :material-file-document-outline: CDD | :material-map-marker-outline: MONT-DORE
-
-- **[Capitaine marine marchande](20261203a7d0.md)**  
-    :material-domain: *SUDILES* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
