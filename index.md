@@ -1,8 +1,17 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1106** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1109** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Manutentionnaire en transport logistique](2026121130b8.md)**  
+    :material-domain: *JL DISTRI NC* | :material-file-document-outline: CDD | :material-map-marker-outline: PAITA
+
+- **[Assistant / Assistante carrières et paie](2026121100ce.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Secrétaire de direction](20261210525a.md)**  
+    :material-domain: *SPRINT PACIFIQUE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 - **[Responsable d'équipe de production de services](20261210af97.md)**  
     :material-domain: *BUREAU VERITAS SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
@@ -84,15 +93,6 @@ Accédez aux **1106** offres d'emploi actuellement actives sur le territoire.
 
 - **[1 Enseignant suppléant annualisé - N°6060/159/2026 /DEFIJ/GRH/AL/JN/CC](202612046be7.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Analyste biologie/microbiologie en industrie](202612045b19.md)**  
-    :material-domain: *AGROCONTROL* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Mécanicien / Mécanicienne de chantier](202612046939.md)**  
-    :material-domain: *SOCIETE CALEDONIENNE DES TRACTEURS* | :material-file-document-outline: CDI | :material-map-marker-outline: PAITA
-
-- **[Boucher-charcutier / Bouchére-charcutiére](202612046540.md)**  
-    :material-domain: *SOCIETE HOUDIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 
 

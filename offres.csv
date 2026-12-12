@@ -1,4 +1,52 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+2026121130b8,Manutentionnaire en transport logistique,1,ACTIVE,N1105,,,CDD,0,1,0,false,,false,false,false,2026-12-11 15:05:59.669+11:00,2026-12-11 15:05:59.669+11:00,,,,,,,6e3ada7c-d20b-4ae1-a1a9-fb0ffb89c52c,1622224001,JL DISTRI NC,SOCIETE A RESPONSABILITE LIMITEE (SARL),JL DISTRI NC,PAITA,Ancienne gare de Paita Complexe commercial Jardins de la Gare,,504.0,
+2026121100ce,Assistant / Assistante carrières et paie,1,ACTIVE,M1501,2026-12-09 11:00:00.000+11:00,LIFOU,CDD,0,0,0,false,SANS_DIPLOME,false,false,true,2026-12-11 11:20:00.105+11:00,2026-12-11 11:22:53.370+11:00,,"Sous l'autorité de la directrice de l’APAHL, l’assistant RH aura pour mission de soutenir la direction dans les missions administratives, sociales et organisationnelles liées à la gestion du personnel dans les limites des domaines infra :
+Gestion administrative du personnel
+• Rédaction des contrats, avenants et documents RH.
+• Gestion des dossiers salariés, registres du personnel, absences, congés, arrêts maladie.
+• Suivi des obligations légales (notamment médecine du travail,).
+• Préparation des procédures disciplinaires, démissions, attestations. Paie et gestion des temps
+• Collecte et saisie des variables de paie.
+• Préparation des bulletins de paie sur CALPAIE Participation au recrutement
+• Rédaction et diffusion des annonces.
+• Tri des candidatures, préqualifications téléphoniques.
+• Organisation des entretiens et suivi des candidats.
+• Participation à l’intégration des nouveaux collaborateurs Participation au développement des compétences
+• Recensement des besoins.
+• Organisation des sessions et gestion des inscriptions.
+Profil
+Compétences techniques :
+- maîtrise du droit du travail et du droit social
+- connaissance de CALPAIE
+- gestion de la paie et des déclarations sociales
+- maîtrise du Pack Office, notamment Excel
+- parler une des langues des îles Loyauté serait un plus (Drehu, Nengone ou Iaii)
+Compétences comportementales :
+- Rigueur, organisation, polyvalence.
+- Discrétion et sens de la confidentialité.
+- Bon relationnel et sens du service.
+-
+Capacité d’adaptation et esprit d’équipe.
+Etre titulaire du permis B.",,com-epife@epefip.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers de l'EPIFE à l'adresse suivante : <a href=""mailto:com-epife@epefip.nc?subject=Offre%20ODE%20%23147926%20-%20Assistant%20%2F%20Assistante%20carri%C3%A8res%20et%20paie%20%28r%C3%A9f.%20Guichet%202026121100ce%29"">com-epife@epefip.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,M1501,471.0,ENTRE_1_ET_2_ANS
+20261210525a,Secrétaire de direction,1,ACTIVE,M1604,2026-12-11 05:14:39.835+11:00,NOUMEA,CDI,0,0,0,true,4,true,false,false,2026-12-11 05:12:31.166+11:00,2026-12-11 05:12:31.166+11:00,,"## Assistant/Assistante de direction
+
+Mission principale
+Assurer la gestion administrative, RH et organisationnelle, en garantissant la fiabilité des données, le suivi du personnel et une coordination optimale avec les superviseurs pour maintenir un service de qualité auprès des clients.
+Responsabilités principales
+•	Gérer les plannings des agents: affectations, remplacements, suivi des besoins opérationnels.
+•	Suivre le pointage quotidien des heures effectuées par les agents et préparer les éléments variables pour l’établissement de la paie.
+•	Rédiger les contrats de travail, avenants et documents RH obligatoires, et mettre à jour les dossiers du personnel.
+•	Effectuer les formalités administratives liées à l’embauche et la débauche
+•	Assurer l’organisation, le suivi et le reporting des formations obligatoires ou complémentaires 
+•	Suivre le budget de formation et garantir la conformité administrative.
+•	Identifier et planifier les besoins en vêtements de travail et équipements
+•	Assurer la gestion administrative des contrats clients et veiller au respect des clauses contractuelles.
+•	Accueillir, orienter et informer les interlocuteurs internes et externes, que ce soit par téléphone ou en présentiel.
+•	Collaborer quotidiennement avec les superviseurs pour assurer la coordination des équipes et maintenir une qualité de service optimale.
+•	Mettre à jour et classer les dossiers administratifs, bases de données et documents internes.
+•	Emettre des factures et avoirs selon les informations transmises par l'exploitation
+•	Suivre les relances clients...
+Merci de transmettre votre candidature à l'adresse : tatamo.lebras@sprintpacifique.nc",,,,,6fb2f660-2476-45b7-b96b-7bed0be90a03,1005966001,SPRINT PACIFIQUE,SOCIETE A RESPONSABILITE LIMITEE (SARL),SPRINT PACIFIQUE,NOUMEA,140 rue Auguste Bénébig Magenta,,477.0,DE_3_A_5_ANS
 20261210af97,Responsable d'équipe de production de services,1,ACTIVE,M1506,2026-12-01 10:00:00.000+11:00,NOUMEA,CDI,0,0,0,false,6,false,false,false,2026-12-10 19:15:44.344+11:00,2026-12-10 19:15:44.344+11:00,,"## Mon offre d'emploi
 
 CE QUE VOUS ALLEZ ACCOMPLIR
