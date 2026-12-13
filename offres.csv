@@ -1,4 +1,58 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+2026121276f7,Adjoint / Adjointe é la direction mercatique,1,ACTIVE,M1705,2027-02-01 10:00:00.000+11:00,MONT-DORE,CDI,0,0,0,true,4,true,false,false,2026-12-12 21:48:22.402+11:00,2026-12-12 21:48:22.402+11:00,,,,,,,9b5f91d8-fafe-489e-a4d8-4b59db5047d2,1686526001,COMITE INTERPROFESSIONNEL D'APPRENTISSAGE,ASSOCIATION LOI 1901 OU ASSIMILE,COMITE INTERPROFESSIONNEL D'APPRENTISSAGE,MONT-DORE,130 rue des Poinsettias,,487.0,ENTRE_1_ET_2_ANS
+2026121247c5,Chef de partie tournant / Cheffe de partie tournante,1,ACTIVE,G1609,2027-01-04 00:00:00.000+11:00,,CDI,0,0,0,false,,true,false,false,2026-12-12 19:18:10.623+11:00,2026-12-12 19:18:10.623+11:00,CAP ou équivalent,"## Recherche Cuisinier ou cuisinière - Betikure Parc Lodge
+
+**Présentation de l'entreprise**
+
+Betikure Parc Lodge est un hôtel-restaurant situé à 5 minutes de Bourail, au cœur d'un jardin botanique de 20 hectares. Son restaurant de 30 couverts, ouvert aux clients extérieurs, sert un petit-déjeuner buffet sucré-salé et un dîner à la carte cuisiné à partir de produits locaux.
+
+**Missions**
+
+Préparer le dîner à la carte, en binôme avec le responsable de cuisine.
+Préparer la veille, avant ou après le service du soir, les denrées du petit-déjeuner buffet.
+Tenir seul(e) la cuisine les jours de repos du responsable de cuisine.
+Assurer la mise en place et respecter les fiches techniques.
+Appliquer les règles d'hygiène (HACCP) : traçabilité, températures, nettoyage.
+Réceptionner et ranger les marchandises, participer aux inventaires, à la plonge et à l'entretien de la cuisine.
+
+**Profil recherché**
+
+Expérience en cuisine de restaurant ; CAP cuisine ou équivalent apprécié.
+Capable de tenir un service seul(e) sur une carte courte.
+Rigueur, organisation, goût du travail en équipe.
+Permis B et véhicule indispensables (hôtel hors du centre de Bourail).
+
+**Conditions**
+Travail en soirée et le week-end selon planning. Période d'essai d'un mois, renouvelable une fois. Rémunération selon la convention HBCR et l'expérience.
+
+**Candidature : CV et lettre de motivation à direction@betikure.com, ou au 46 23 60.**",,,,,40e288df-cb16-4950-9fea-46c36330dfb1,1026087001,BETIKURE PARC LODGE,SOCIETE A RESPONSABILITE LIMITEE (SARL),BETIKURE PARC LODGE,BOURAIL,la Taraudière,,488568.0,ENTRE_1_ET_2_ANS
+20261212724c,Réceptionniste en hétellerie,1,ACTIVE,G1703,2027-01-04 00:00:00.000+11:00,BOURAIL,CDI,0,0,0,false,SANS_DIPLOME,true,false,false,2026-12-12 19:09:10.427+11:00,2026-12-12 19:09:10.427+11:00,,"## Recherche Employé(e) polyvalent(e) accueil et service en salle - Betikure Parc Lodge
+
+**Présentation de l'entreprise**
+
+Betikure Parc Lodge est un hôtel-restaurant situé à 5 minutes de Bourail, au cœur d'un jardin botanique de 20 hectares. Il compte 13 logements, une piscine à débordement et un restaurant ouvert aux clients extérieurs. Ouvert toute l'année, il accueille des familles, des couples, des voyageurs du monde entier et des entreprises.
+
+**Missions**
+
+Accueillir les clients, gérer les arrivées et les départs, présenter l'hôtel et les logements.
+Tenir les réservations, répondre au téléphone et aux emails.
+Encaisser et tenir la caisse.
+Proposer les services de l'hôtel : dîner, petit-déjeuner, activités, massages.
+En soirée : mettre en place la salle, accueillir et installer les clients, présenter la carte et les vins, prendre les commandes, servir, tenir le bar et remettre la salle en ordre.
+
+**Profil recherché**
+
+Première expérience en hôtellerie, accueil ou restauration appréciée ; débutant motivé accepté et formé.
+Sens du contact, présentation soignée, ponctualité.
+Français courant, anglais de base.
+À l'aise avec un ordinateur.
+Permis B et véhicule indispensables (hôtel hors du centre de Bourail).
+
+**Conditions**
+Travail en journée à l'accueil et en soirée en salle, week-end selon planning. Période d'essai d'un mois, renouvelable une fois. Rémunération selon la convention HBCR et l'expérience.
+
+**Candidature : CV et lettre de motivation à direction@betikure.com, ou au 46 23 60.**",,,,,40e288df-cb16-4950-9fea-46c36330dfb1,1026087001,BETIKURE PARC LODGE,SOCIETE A RESPONSABILITE LIMITEE (SARL),BETIKURE PARC LODGE,BOURAIL,la Taraudière,,205.0,NON_EXIGE
+20261212d90a,Technicien / Technicienne de maintenance végétale,1,ACTIVE,A1301,2026-12-12 14:38:41.762+11:00,DUMBEA,CDD,0,3,0,false,,true,false,false,2026-12-12 14:38:29.748+11:00,2026-12-12 14:38:29.748+11:00,,,,,,,73164dc1-e794-489e-8bed-3cf8332b63cf,1460781001,MANAMANO,SOCIETE A RESPONSABILITE LIMITEE (SARL),MANAMANO,DUMBEA,Tranche 3 de la ZAC PANDA,,12.0,ENTRE_1_ET_2_ANS
 2026121130b8,Manutentionnaire en transport logistique,1,ACTIVE,N1105,,,CDD,0,1,0,false,,false,false,false,2026-12-11 15:05:59.669+11:00,2026-12-11 15:05:59.669+11:00,,,,,,,6e3ada7c-d20b-4ae1-a1a9-fb0ffb89c52c,1622224001,JL DISTRI NC,SOCIETE A RESPONSABILITE LIMITEE (SARL),JL DISTRI NC,PAITA,Ancienne gare de Paita Complexe commercial Jardins de la Gare,,504.0,
 2026121100ce,Assistant / Assistante carrières et paie,1,ACTIVE,M1501,2026-12-09 11:00:00.000+11:00,LIFOU,CDD,0,0,0,false,SANS_DIPLOME,false,false,true,2026-12-11 11:20:00.105+11:00,2026-12-11 11:22:53.370+11:00,,"Sous l'autorité de la directrice de l’APAHL, l’assistant RH aura pour mission de soutenir la direction dans les missions administratives, sociales et organisationnelles liées à la gestion du personnel dans les limites des domaines infra :
 Gestion administrative du personnel
