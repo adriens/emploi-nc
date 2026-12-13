@@ -1,8 +1,20 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1109** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1113** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Adjoint / Adjointe é la direction mercatique](2026121276f7.md)**  
+    :material-domain: *COMITE INTERPROFESSIONNEL D'APPRENTISSAGE* | :material-file-document-outline: CDI | :material-map-marker-outline: MONT-DORE
+
+- **[Chef de partie tournant / Cheffe de partie tournante](2026121247c5.md)**  
+    :material-domain: *BETIKURE PARC LODGE* | :material-file-document-outline: CDI | :material-map-marker-outline: BOURAIL
+
+- **[Réceptionniste en hétellerie](20261212724c.md)**  
+    :material-domain: *BETIKURE PARC LODGE* | :material-file-document-outline: CDI | :material-map-marker-outline: BOURAIL
+
+- **[Technicien / Technicienne de maintenance végétale](20261212d90a.md)**  
+    :material-domain: *MANAMANO* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
 
 - **[Manutentionnaire en transport logistique](2026121130b8.md)**  
     :material-domain: *JL DISTRI NC* | :material-file-document-outline: CDD | :material-map-marker-outline: PAITA
@@ -81,18 +93,6 @@ Accédez aux **1109** offres d'emploi actuellement actives sur le territoire.
 
 - **[Technicien électrotechnicien / Technicienne électrotechnicienne en installation industrielle](20261207fdcd.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[Second boucher / Seconde bouchére](202612076147.md)**  
-    :material-domain: *LOKANA* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
-
-- **[Technicien applicateur / Technicienne applicatrice hygiéniste](20261206bc45.md)**  
-    :material-domain: *LA MILLAVOISE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Responsable de magasin](202612041411.md)**  
-    :material-domain: *KIM MARCHÉ* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[1 Enseignant suppléant annualisé - N°6060/159/2026 /DEFIJ/GRH/AL/JN/CC](202612046be7.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 
 
