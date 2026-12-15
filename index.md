@@ -1,8 +1,47 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1113** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1123** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Journaliste reporter / reportrice d'images](20261215c6e2.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Technicien / Technicienne informatique](20261215b0eb.md)**  
+    :material-domain: *PARTNERMICRO* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
+
+- **[Chef barman / Cheffe barmaid](20261215d631.md)**  
+    :material-domain: *TINA RESTAURATION* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Comptable général / Comptable générale](20261214cf3d.md)**  
+    :material-domain: *PGA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Secrétaire généraliste](20261214f932.md)**  
+    :material-domain: *SELARL D'AVOCAT VALERIE LUCAS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Secrétaire Général](20261214a7a4.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Chauffeur routier / Chauffeuse routiére](20261214cc5e.md)**  
+    :material-domain: *MANAMANO* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
+
+- **[1 Chauffeur polyvalent - 3134-26-1840/SR du 11/12/2026](202612144ed2.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Chef de centre d'incendie et de secours - 3134 - 26 - 1841 / SR du 11/12/2026](20261214b18b.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Secrétaire général adjoint - 3134-26-1839 / SR du 11/12/2026](20261214eb22.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Esthéticien praticien / Esthéticienne praticienne](202612147057.md)**  
+    :material-domain: *MACHEDA Lindsey* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Pharmacien / Pharmacienne en officine](20261214e089.md)**  
+    :material-domain: *PHARMACIE DE BOURAIL* | :material-file-document-outline: CDD | :material-map-marker-outline: BOURAIL
+
+- **[Collaborateur / Collaboratrice d'expertise comptable](20261213ddf3.md)**  
+    :material-domain: *PLEIN CAP EXPERTISE COMPTABLE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 - **[Adjoint / Adjointe é la direction mercatique](2026121276f7.md)**  
     :material-domain: *COMITE INTERPROFESSIONNEL D'APPRENTISSAGE* | :material-file-document-outline: CDI | :material-map-marker-outline: MONT-DORE
@@ -25,8 +64,8 @@ Accédez aux **1113** offres d'emploi actuellement actives sur le territoire.
 - **[Secrétaire de direction](20261210525a.md)**  
     :material-domain: *SPRINT PACIFIQUE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
-- **[Responsable d'équipe de production de services](20261210af97.md)**  
-    :material-domain: *BUREAU VERITAS SA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+- **[Moniteur / Monitrice d'équitation](20261210b437.md)**  
+    :material-domain: *ASSOCIATION HIPPIQUE LA GOURMETTE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[1 Conseiller de clientèle professionnels confirmé](20261210555b.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
@@ -54,45 +93,6 @@ Accédez aux **1113** offres d'emploi actuellement actives sur le territoire.
 
 - **[Comptable spécialisé / Comptable spécialisée paie](20261209fe65.md)**  
     :material-domain: *COURTE ET FILS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Pilote d'hélicoptére](202612082ff2.md)**  
-    :material-domain: *HELICOCEAN* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Secrétaire polyvalent / Secrétaire polyvalente](202612080d27.md)**  
-    :material-domain: *MGN SERVICES* | :material-file-document-outline: CDD | :material-map-marker-outline: YATE
-
-- **[Technicien / Technicienne de maintenance en électronique](202612085c52.md)**  
-    :material-domain: *ELECTRO PORTE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[1 Enseignant suppléant annualisé - N°6060/160/2026 /DEFIJ/GRH/AL/JN/CC](2026120825fe.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Volontaire service civique en communication (Public 18 à 25 ans)](202612081442.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Enseignant(e) de Cuivres, Vents](20261208bf06.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Enseignant(e) de Chant Musiques Actuelles](20261208787f.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Agent / Agente d'enquétes](20261207dfdb.md)**  
-    :material-domain: *I-SCOPE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Consultant / Consultante en organisation et management](20261207f25b.md)**  
-    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Manager de centre-ville](202612078820.md)**  
-    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Dessinateur / Dessinatrice d'études en électricité](202612076c4e.md)**  
-    :material-domain: *NEODEL* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Employé polyvalent / Employée polyvalente de restauration](20261207780a.md)**  
-    :material-domain: *NGUYEN THI LAN Sp (usage TRAN DUC SON)* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Technicien électrotechnicien / Technicienne électrotechnicienne en installation industrielle](20261207fdcd.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
 
 
 
