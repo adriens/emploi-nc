@@ -1,8 +1,35 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1123** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1130** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Gestionnaire d'immeubles](202612169cf9.md)**  
+    :material-domain: *GAUTIER IMMOBILIER* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Secrétaire comptable](20261216abaa.md)**  
+    :material-domain: *GAUTIER IMMOBILIER* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Secrétaire comptable](20261216905e.md)**  
+    :material-domain: *FOUCHER Max, Aimé, Marie* | :material-file-document-outline: CDD | :material-map-marker-outline: BOULOUPARIS
+
+- **[1 Professeur / Professeure d'anglais espagnol](202612162021.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Docteur en pharmacie](20261215e481.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[Laveur / Laveuse de véhicules automobiles](20261215c8dd.md)**  
+    :material-domain: *GROUPEMENT D'EMPLOYEURS DE LA ZONE VKPP* | :material-file-document-outline: CDD | :material-map-marker-outline: KONE
+
+- **[Pharmacien / Pharmacienne en officine](20261215e73d.md)**  
+    :material-domain: *PHARMACIE DU MALL* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
+
+- **[Vendeur / Vendeuse en équipement du foyer](202612157c38.md)**  
+    :material-domain: *AUTOSTORE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[1 Chargé(e) de l'antenne de Koné](202612152707.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 - **[Journaliste reporter / reportrice d'images](20261215c6e2.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
@@ -19,7 +46,7 @@ Accédez aux **1123** offres d'emploi actuellement actives sur le territoire.
 - **[Secrétaire généraliste](20261214f932.md)**  
     :material-domain: *SELARL D'AVOCAT VALERIE LUCAS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
-- **[Secrétaire Général](20261214a7a4.md)**  
+- **[1 Secrétaire Général](20261214a7a4.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 - **[Chauffeur routier / Chauffeuse routiére](20261214cc5e.md)**  
@@ -66,33 +93,6 @@ Accédez aux **1123** offres d'emploi actuellement actives sur le territoire.
 
 - **[Moniteur / Monitrice d'équitation](20261210b437.md)**  
     :material-domain: *ASSOCIATION HIPPIQUE LA GOURMETTE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[1 Conseiller de clientèle professionnels confirmé](20261210555b.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[1 Technicien / Technicienne arboricole](202612101f7f.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[Ingénieur / Ingénieure en génie thermique](202612104e9d.md)**  
-    :material-domain: *ELIO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Ingénieur / Ingénieure en efficacité énergétique](202612108417.md)**  
-    :material-domain: *ELIO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Magasinier / Magasiniére gestionnaire de stocks](202612105c0a.md)**  
-    :material-domain: *TECHNIC INDUSTRIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Agent / Agente de transit maritime](20261209cd55.md)**  
-    :material-domain: *GEODIS FF NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Mécanicien / Mécanicienne d'entretien industriel](20261209deba.md)**  
-    :material-domain: *STE LE NICKEL - SLN SA* | :material-file-document-outline: INTERIM | :material-map-marker-outline: NOUMEA
-
-- **[1 Professeur d'Éducation Physique et Sportive (H/F)](202612090793.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Comptable spécialisé / Comptable spécialisée paie](20261209fe65.md)**  
-    :material-domain: *COURTE ET FILS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
