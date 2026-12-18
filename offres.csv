@@ -1,4 +1,72 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+202612172588,Acheteur industriel / Acheteuse industrielle,1,ACTIVE,M1101,2027-01-11 00:00:00.000+11:00,NOUMEA,CDIC,0,6,0,true,7,true,false,false,2026-12-17 14:08:53.182+11:00,2026-12-17 14:08:53.182+11:00,Diplome d'ingénieur ou Equivalent,"Nous recherchons activement un Acheteur de Prestations - H/F afin d’agrandir nos équipes et travailler sur des projets d’envergure.
+
+Dans ce contexte, vous êtes amené(e) à :
+
+Analyse du besoin de prestation
+	Appréhender la stratégie du département achats en liaison avec sa hiérarchie.
+	Analyser le besoin auprès du donneur d’ordres : attentes, enjeux, objectifs, risques potentiels, historique de sa demande.
+	Co-rédiger le cahier des charges, clarifier les spécifications, co-déterminer le budget prévisionnel.
+	Définir la procédure de consultation des fournisseurs, les critères de leur sélection (homologations, performance technique, délai de livraison, santé économique).
+	Effectuer une veille réglementaire, technique, concurrentielle, fournisseurs et des évolutions pouvant impacter le projet, en lien avec les directions métiers concernées.
+
+
+Recherche des prestataires sourcing et pré-qualification
+	Rechercher les fournisseurs de son marché, exploiter la base interne, auditer de nouveaux candidats, demander des devis chiffrés des RFQ request for quotation.
+	Chiffrer la performance financière attendue : le coût global d’achat TCO (total cost of ownership).
+	Comparer la performance des prestataires, les mettre en concurrence selon le cahier des charges : compréhension de la prestation demandée, expériences, références clients, santé financière. 
+	Constituer un panel de fournisseurs short listés.
+	Rédiger la documentation destinée aux prestataires, lancer la procédure de consultation.  
+
+Négociation et contractualisation de la commande 
+	Négocier sur les points critiques pour le donneur d’ordres (spécifications fonctionnelles et techniques, durée de la prestation, droits de propriété intellectuelle.
+	Négocier les clauses contractuelles : délai de paiement et de livraison, garantie et modalités de résiliation.
+	Rédiger, avec le service juridique, le contrat d’acquisition, signifier l’attribution du marché.
+
+Suivi contractuel, opérationnel et financier de la prestation
+	Suivre l’avancement de l’intervention, la qualité des livrables, régler les litiges (non-conformités contractuelles). 
+	Évaluer la satisfaction du donneur d’ordres et la performance opérationnelle du prestataire, remonter les informations, participer à l’amélioration continue du processus achat.
+	Assurer le reporting et le suivi budgétaire (factures, règlements).
+	Mettre à jour les tableaux de bord (indicateurs de performance KPI key performance indicators), les données transactions et fournisseurs dans l’ERP achats.",,,,,6cdc135e-f505-4aa7-8c74-3463195cbdc4,1327352001,EASY SKILL,SOCIETE PAR ACTIONS SIMPLIFIEE (SAS),EASY SKILL,NOUMEA,24 rue de la République Centre Ville,,456.0,AU_MOINS_5_ANS
+20261217ce41,Opérateur polyvalent / Opératrice polyvalente montage-assemblage mécanique,1,ACTIVE,H2909,2026-12-17 00:00:00.000+11:00,NOUMEA,CDD,0,0,1,false,,true,false,false,2026-12-17 13:30:12.789+11:00,2026-12-17 13:30:12.789+11:00,,"OFFRE D'EMPLOI – OPÉRATEUR DE CONFECTION DE FLEXIBLES ET RACCORDS (H/F)
+
+Dans le cadre de notre activité, nous recherchons un(e) Opérateur(trice) de confection de flexibles et raccords pour renforcer notre équipe.
+
+Vos missions principales :
+Réaliser la confection de flexibles hydrauliques selon les demandes clients.
+Effectuer la coupe des flexibles aux dimensions souhaitées.
+Assurer le montage et le sertissage des raccords et embouts.
+Contrôler la conformité et la qualité des flexibles réalisés.
+Préparer les commandes et assurer le rangement du poste de travail.
+Respecter les consignes de sécurité et les procédures de travail.
+
+Profil recherché :
+Vous êtes manuel(le), rigoureux(se) et organisé(e).
+Vous avez une bonne capacité d'adaptation et appréciez le travail en équipe.
+Vous êtes à l'aise avec l'utilisation d'outillage et de machines de production.
+Une expérience dans le domaine hydraulique, mécanique ou industriel serait appréciée.
+Débutant accepté si motivé et disposé à être formé.
+
+Compétences appréciées :
+Connaissance des flexibles hydrauliques et de leurs raccordements.
+Utilisation de machines de coupe et de sertissage.
+Lecture de références techniques et respect des dimensions.
+
+Offre pouvant déboucher sur un CDI 
+
+Candidature par mail à raf@euphedra.nc",,,,,629831f0-f312-44a5-8b59-16d48bb19385,0743880001,I.F.T. PACIFIC,SOCIETE A RESPONSABILITE LIMITEE (SARL),I.F.T. PACIFIC,NOUMEA,31 rue Ampère Zone industrielle de Ducos,,286.0,
+202612162409,Ingénieur / Ingénieure génie civil en ouvrage d'art,1,ACTIVE,F1111,2027-02-01 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,true,7,true,true,true,2026-12-17 09:58:33.406+11:00,2026-12-17 09:58:33.406+11:00,Diplôme d'ingénieur ou master en génie civil / structures,"**Ingénieur(e) structure – Ouvrages d'art, maritime et génie civil – CDI à Nouméa**
+
+**GEMOCE** est un bureau d'études calédonien spécialisé en ouvrages d'art, ouvrages maritimes et génie civil. Il intervient en maîtrise d'œuvre, expertise et études d'exécution pour des clients publics et privés : ponts, quais, wharfs, soutènements, réservoirs, en construction neuve comme en réparation.
+
+**Missions** : conception et dimensionnement des ouvrages, des études préliminaires à l'exécution (béton armé, béton précontraint, charpente métallique, fondations, soutènements) ; modélisation sous Robot Structural Analysis ; diagnostics et recalculs d'ouvrages existants ; VISA des documents d'exécution des entreprises ; pilotage des projeteurs ; rédaction des notes de calcul, rapports et pièces de DCE ; participation à l'analyse des offres et au suivi de chantier.
+
+**Profil** : ingénieur avec 3 à 5 ans d'expérience en bureau d'études structure ; une expérience en ouvrages d'art ou maritimes serait un plus ; connaissance des règlements BAEL, BPEL, Eurocodes, fascicules 61 titre II et 62 titre V ; une connaissance des marchés publics en Nouvelle-Calédonie serait un plus ; bon niveau d'anglais (technique et rédactionnel) ; permis B.
+
+Poste basé à Nouméa, avec déplacements sur le territoire et dans la région Pacifique. Véhicule de fonction, mutuelle, téléphone. Rémunération selon profil.
+
+**Candidature** : CV et lettre de motivation à contact@gemoce.nc, objet « ING-STRU ».",,,,,59cd35f3-b5ca-42a2-9999-b94da08c2a6e,1503796001,GEMOCE,SOCIETE A RESPONSABILITE LIMITEE (SARL),GEMOCE,NOUMEA,10 rue Isidore le Goupils Motor-Pool Résidence Galactée,,403089.0,DE_3_A_5_ANS
+20261216b793,Agent / Agente d'accueil,1,ACTIVE,M1601,2026-12-17 00:00:00.000+11:00,DUMBEA,CDD,0,4,0,false,4,false,false,false,2026-12-17 07:00:39.454+11:00,2026-12-17 07:00:39.454+11:00,,,,,,,c68398ce-1504-4ff9-827e-dc6996fcb7df,1043728003,PACIFIC CARE,SOCIETE A RESPONSABILITE LIMITEE (SARL),PACIFIC CARE,DUMBEA,43 boulevard Joseph Wamytan,,474.0,DE_3_A_5_ANS
 202612169cf9,Gestionnaire d'immeubles,1,ACTIVE,C1501,,NOUMEA,CDI,0,0,0,false,3,true,false,false,2026-12-16 18:25:20.086+11:00,2026-12-16 18:25:20.086+11:00,,,,,,,b6f1d03c-b114-4973-ad58-4f00b05a1356,1369362001,GAUTIER IMMOBILIER,SOCIETE A RESPONSABILITE LIMITEE (SARL),GAUTIER IMMOBILIER,NOUMEA,142 rue Auguste Bénébig Magenta IMMEUBLE RENAISSANCE,,76.0,DE_3_A_5_ANS
 20261216abaa,Secrétaire comptable,1,ACTIVE,M1608,,NOUMEA,CDI,0,0,0,false,,true,false,false,2026-12-16 18:17:31.425+11:00,2026-12-16 18:17:31.425+11:00,,"SECRETAIRE AIDE COMPTABLE
 VOTRE MISSION :
