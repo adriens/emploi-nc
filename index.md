@@ -1,8 +1,35 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1134** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1142** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Expert / Experte juridique](20261218df06.md)**  
+    :material-domain: *SARETEC OCEANIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Conseiller / Conseillére en évolution professionnelle (CEP)](2026121878a7.md)**  
+    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Aide-animateur (Emplois-Vacances)](2026121805ab.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Agent administratif (Emploi-Vacances)](2026121801ec.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Agent polyvalent (Emploi-Vacances)](20261218fcb2.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Superviseur / Superviseuse de chantier](202612179362.md)**  
+    :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
+
+- **[Responsable de projet industriel](202612174f91.md)**  
+    :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
+
+- **[Agent / Agente de sécurité](202612179e9e.md)**  
+    :material-domain: *ERYS SECURITE NC* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[1 Mécanicien (H/F)](2026121705fa.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 - **[Acheteur industriel / Acheteuse industrielle](202612172588.md)**  
     :material-domain: *EASY SKILL* | :material-file-document-outline: CDIC | :material-map-marker-outline: NOUMEA
@@ -66,33 +93,6 @@ Accédez aux **1134** offres d'emploi actuellement actives sur le territoire.
 
 - **[1 Chauffeur polyvalent - 3134-26-1840/SR du 11/12/2026](202612144ed2.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Chef de centre d'incendie et de secours - 3134 - 26 - 1841 / SR du 11/12/2026](20261214b18b.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Secrétaire général adjoint - 3134-26-1839 / SR du 11/12/2026](20261214eb22.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Esthéticien praticien / Esthéticienne praticienne](202612147057.md)**  
-    :material-domain: *MACHEDA Lindsey* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Pharmacien / Pharmacienne en officine](20261214e089.md)**  
-    :material-domain: *PHARMACIE DE BOURAIL* | :material-file-document-outline: CDD | :material-map-marker-outline: BOURAIL
-
-- **[Collaborateur / Collaboratrice d'expertise comptable](20261213ddf3.md)**  
-    :material-domain: *PLEIN CAP EXPERTISE COMPTABLE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Adjoint / Adjointe é la direction mercatique](2026121276f7.md)**  
-    :material-domain: *COMITE INTERPROFESSIONNEL D'APPRENTISSAGE* | :material-file-document-outline: CDI | :material-map-marker-outline: MONT-DORE
-
-- **[Chef de partie tournant / Cheffe de partie tournante](2026121247c5.md)**  
-    :material-domain: *BETIKURE PARC LODGE* | :material-file-document-outline: CDI | :material-map-marker-outline: BOURAIL
-
-- **[Réceptionniste en hétellerie](20261212724c.md)**  
-    :material-domain: *BETIKURE PARC LODGE* | :material-file-document-outline: CDI | :material-map-marker-outline: BOURAIL
-
-- **[Technicien / Technicienne de maintenance végétale](20261212d90a.md)**  
-    :material-domain: *MANAMANO* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
 
 
 
