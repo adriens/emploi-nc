@@ -1,8 +1,20 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1142** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1146** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Commis / Commise de restaurant](202612189fc9.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Barman / Barmaid expert en cocktails](2026121891f9.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Demi-chef / Demi-cheffe de rang](20261218bb6f.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Serveur / Serveuse de restaurant](202612189168.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Expert / Experte juridique](20261218df06.md)**  
     :material-domain: *SARETEC OCEANIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
@@ -81,18 +93,6 @@ Accédez aux **1142** offres d'emploi actuellement actives sur le territoire.
 
 - **[Comptable général / Comptable générale](20261214cf3d.md)**  
     :material-domain: *PGA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Secrétaire généraliste](20261214f932.md)**  
-    :material-domain: *SELARL D'AVOCAT VALERIE LUCAS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[1 Secrétaire Général](20261214a7a4.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Chauffeur routier / Chauffeuse routiére](20261214cc5e.md)**  
-    :material-domain: *MANAMANO* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
-
-- **[1 Chauffeur polyvalent - 3134-26-1840/SR du 11/12/2026](202612144ed2.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
 
 

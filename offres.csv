@@ -1,4 +1,94 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+202612189fc9,Commis / Commise de restaurant,1,ACTIVE,G1803,2026-12-21 00:00:00.000+11:00,NOUMEA,CDD,0,3,0,false,,false,false,false,2026-12-19 07:51:38.852+11:00,2026-12-19 07:51:38.852+11:00,,"## COMMIS DE CUISINE
+
+Le Blue Lagoon, bar-restaurant de la Baie des Citrons, recrute un ou une commis de cuisine à temps plein CDD evolutif en CDI
+
+Tes missions :
+
+• Préparer la mise en place : légumes, sauces, garnitures, portions
+• Aider le chef pendant le service, au poste qu'il te confie
+• Dresser les assiettes 
+• Réceptionner et ranger les marchandises sous la responsabilité du chef
+• Respecter les règles d'hygiène, la marche en avant et le nettoyage du poste
+
+Ton profil :
+
+• Un CAP cuisine ou une première expérience
+• Rapide, organisé(e) et propre
+• Capable de suivre les consignes et de tenir le rythme pendant le rush
+• Esprit d'équipe
+• Disponible le soir, le week-end et les jours fériés
+
+Horaires en coupure : 10h-14h30 et 17h-22h, selon planning.
+
+Envoie ton CV à noumeabluelagoon@gmail.com avec ""CANDIDATURE COMMIS DE CUISINE"" en objet",,,,,87f04f16-8b3f-45cb-bb6e-6de8f03316ac,1671619001,BLUE LAGOON,SOCIETE A RESPONSABILITE LIMITEE (SARL),BLUE LAGOON,NOUMEA,33 promenade Roger Laroque,,208.0,DE_3_A_5_ANS
+2026121891f9,Barman / Barmaid expert en cocktails,1,ACTIVE,G1801,2026-12-21 00:00:00.000+11:00,NOUMEA,CDD,0,6,0,false,,true,false,false,2026-12-19 07:45:48.471+11:00,2026-12-19 07:45:48.471+11:00,,"## BARMAN/BARMAID
+
+Le Blue Lagoon, bar-restaurant de la Baie des Citrons, recrute un barman ou une barmaid à temps plein CDD evolutif en CDI
+
+Tes missions :
+
+• Préparer les cocktails signature et les boissons de la carte
+• Gérer le bar pendant le service, en lien avec la salle
+• Assurer la mise en place, les stocks et la propreté du bar
+• Conseiller les clients au comptoir
+
+Ton profil :
+
+• Une expérience en bar ou en cocktails
+• Rapide et précis(e), même quand ça se remplit
+• Rigoureux(se) sur l'hygiène et les dosages
+• Bon contact client, esprit d'équipe
+• Disponible le soir, le week-end et les jours fériés
+
+Horaires en coupure : 10h-14h30 et 17h-22h, selon planning.
+
+Envoie ton CV à noumeabluelagoon@gmail.com avec ""CANDIDATURE BARMAN/BARMAID"" en objet.",,,,,87f04f16-8b3f-45cb-bb6e-6de8f03316ac,1671619001,BLUE LAGOON,SOCIETE A RESPONSABILITE LIMITEE (SARL),BLUE LAGOON,NOUMEA,33 promenade Roger Laroque,,206.0,DE_3_A_5_ANS
+20261218bb6f,Demi-chef / Demi-cheffe de rang,1,ACTIVE,G1810,2026-12-21 00:00:00.000+11:00,NOUMEA,CDD,0,6,0,false,,false,false,false,2026-12-19 07:40:58.910+11:00,2026-12-19 07:40:58.910+11:00,,"## CHEF/CHEFFE DE RANG
+
+Le Blue Lagoon, bar-restaurant de la Baie des Citrons, recrute un ou une chef de rang à temps plein en CDD evolutif en CDI.
+
+Tes missions :
+
+• Gérer ton rang du début à la fin du service
+• Organiser et encadrer les serveurs pendant le service
+• Faire le lien avec la cuisine et le bar pour que les plats partent au bon moment
+• Prendre en charge les groupes et les grandes tablées
+• Veiller à la qualité de l'accueil et à la satisfaction des clients
+
+Ton profil :
+
+• Au moins 2 ans d'expérience en salle, dont une première expérience de chef de rang ou de responsable
+• Capable de gérer des gros services dans le rush avec efficacité et organisation 
+• Sens de l'organisation et de l'anticipation, même en plein rush
+• Capable de donner des consignes avec calme et bonne humeur
+• Exigeant(e) sur la qualité du service
+• Disponible le soir, le week-end et les jours fériés
+
+Horaires en coupure : 10h-14h30 et 17h-22h, selon planning.
+
+Envoie ton CV et quelques mots sur ton expérience à noumeabluelagoon@gmail.com",,,,,87f04f16-8b3f-45cb-bb6e-6de8f03316ac,1671619001,BLUE LAGOON,SOCIETE A RESPONSABILITE LIMITEE (SARL),BLUE LAGOON,NOUMEA,33 promenade Roger Laroque,,488861.0,DE_3_A_5_ANS
+202612189168,Serveur / Serveuse de restaurant,1,ACTIVE,G1803,2026-12-21 00:00:00.000+11:00,NOUMEA,CDD,0,3,0,false,3,false,false,false,2026-12-19 06:49:56.004+11:00,2026-12-19 06:49:56.004+11:00,,"## SERVEUR/SERVEUSE
+
+Le Blue Lagoon, bar-restaurant de la Baie des Citrons, recrute un serveur ou une serveuse à temps plein en CDD evolutif en CDI.
+
+Tes missions :
+
+• Accueillir et installer les clients
+• Prendre les commandes et conseiller sur la carte et les cocktails
+• Servir les plats et les boissons, débarrasser
+• Participer à la mise en place et à la fermeture
+
+Ton profil :
+
+• Une première expérience en salle est un plus, mais la motivation compte avant tout
+• Souriant(e), rapide et organisé(e)
+• À l'aise en équipe et dans le rush
+• Disponible le soir, le week-end et les jours fériés
+
+Horaires en coupure : 10h-14h30 et 17h-22h, selon planning.
+
+Envoie ton CV à noumeabluelagoon@gmail.com",,,,,87f04f16-8b3f-45cb-bb6e-6de8f03316ac,1671619001,BLUE LAGOON,SOCIETE A RESPONSABILITE LIMITEE (SARL),BLUE LAGOON,NOUMEA,33 promenade Roger Laroque,,208.0,DE_3_A_5_ANS
 20261218df06,Expert / Experte juridique,1,ACTIVE,K1903,2027-01-11 10:00:00.000+11:00,NOUMEA,CDI,0,0,0,true,7,false,false,false,2026-12-19 00:52:38.878+11:00,2026-12-19 00:52:38.878+11:00,Ingénieur bâtiment,"À propos de nous
 Nous recherchons suite à notre implantation sur la Nouvelle Calédonie, notre futur Expert Construction !
 
