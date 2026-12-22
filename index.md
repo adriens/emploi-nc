@@ -1,8 +1,23 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1146** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1150** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Attaché commercial / Attachée commerciale tourisme](202612217f2d.md)**  
+    :material-domain: *SPL AGENCE D'ATTRACTIVITE SUD TOURISME* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[1 Chargé de contact clientèle](20261221447b.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[Moniteur / Monitrice de voile](2026122015be.md)**  
+    :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDI | :material-map-marker-outline: LIFOU
+
+- **[Educateur / Educatrice d'activités sportives](202612205b4a.md)**  
+    :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDD | :material-map-marker-outline: LIFOU
+
+- **[Assistant administratif / Assistante administrative](202612200e24.md)**  
+    :material-domain: *PACIFIKONDUITE* | :material-file-document-outline: CDD | :material-map-marker-outline: MONT-DORE
 
 - **[Commis / Commise de restaurant](202612189fc9.md)**  
     :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -78,21 +93,6 @@ Accédez aux **1146** offres d'emploi actuellement actives sur le territoire.
 
 - **[Vendeur / Vendeuse en équipement du foyer](202612157c38.md)**  
     :material-domain: *AUTOSTORE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[1 Chargé(e) de l'antenne de Koné](202612152707.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Journaliste reporter / reportrice d'images](20261215c6e2.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Technicien / Technicienne informatique](20261215b0eb.md)**  
-    :material-domain: *PARTNERMICRO* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
-
-- **[Chef barman / Cheffe barmaid](20261215d631.md)**  
-    :material-domain: *TINA RESTAURATION* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Comptable général / Comptable générale](20261214cf3d.md)**  
-    :material-domain: *PGA* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
