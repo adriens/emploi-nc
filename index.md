@@ -1,8 +1,29 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1150** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1157** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[1 Professeur de français](2026122246d1.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[1 Professeur d'histoire géographie et d'enseignement moral et civique](20261222c05e.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Technicien de surface en milieu scolaire](2026122260fb.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Agent de surveillance scolaire et de restauration](2026122270ab.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
+
+- **[Directeur / Directrice de centre de profit](2026122212f6.md)**  
+    :material-domain: *FEDERATION DES OEUVRES LAIQUES* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
+
+- **[Adjoint / Adjointe de la direction en hétellerie-restauration](202612215ce5.md)**  
+    :material-domain: *SOCIETE DE RESTAURATION DU PACIFIQUE SUD* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Agent / Agente de manutention de charges lourdes](202612216753.md)**  
+    :material-domain: *NOUMEA ARCHIVES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Attaché commercial / Attachée commerciale tourisme](202612217f2d.md)**  
     :material-domain: *SPL AGENCE D'ATTRACTIVITE SUD TOURISME* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -72,27 +93,6 @@ Accédez aux **1150** offres d'emploi actuellement actives sur le territoire.
 
 - **[Gestionnaire d'immeubles](202612169cf9.md)**  
     :material-domain: *GAUTIER IMMOBILIER* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Secrétaire comptable](20261216abaa.md)**  
-    :material-domain: *GAUTIER IMMOBILIER* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Secrétaire comptable](20261216905e.md)**  
-    :material-domain: *FOUCHER Max, Aimé, Marie* | :material-file-document-outline: CDD | :material-map-marker-outline: BOULOUPARIS
-
-- **[1 Professeur / Professeure d'anglais espagnol](202612162021.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[1 Docteur en pharmacie](20261215e481.md)**  
-    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
-
-- **[Laveur / Laveuse de véhicules automobiles](20261215c8dd.md)**  
-    :material-domain: *GROUPEMENT D'EMPLOYEURS DE LA ZONE VKPP* | :material-file-document-outline: CDD | :material-map-marker-outline: KONE
-
-- **[Pharmacien / Pharmacienne en officine](20261215e73d.md)**  
-    :material-domain: *PHARMACIE DU MALL* | :material-file-document-outline: CDD | :material-map-marker-outline: DUMBEA
-
-- **[Vendeur / Vendeuse en équipement du foyer](202612157c38.md)**  
-    :material-domain: *AUTOSTORE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 
 
