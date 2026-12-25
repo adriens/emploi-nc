@@ -1,8 +1,14 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1176** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1167** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[1 Superviseur de site minier](2026122485c9.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
+
+- **[Chef cuisinier / cuisinière](20261223fc8f.md)**  
+    :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
 
 - **[Responsable de préparation de vol](202612238ffd.md)**  
     :material-domain: *HELICOCEAN* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -37,22 +43,7 @@ Accédez aux **1176** offres d'emploi actuellement actives sur le territoire.
 - **[Professeur / Professeure d'enseignement agricole](2026122280e5.md)**  
     :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
-- **[Professeur / Professeure d'enseignement agricole](20261222757c.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
 - **[Professeur / Professeure d'enseignement agricole](202612225c51.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'enseignement agricole](20261222c0a9.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'enseignement agricole](20261222517a.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'enseignement agricole](202612225de3.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure de lycée professionnel en enseignement technique](202612220c28.md)**  
     :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Professeur / Professeure de matiéres littéraires](202612220ec2.md)**  
@@ -64,26 +55,8 @@ Accédez aux **1176** offres d'emploi actuellement actives sur le territoire.
 - **[Agent de surveillance scolaire et de restauration](2026122270ab.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
 
-- **[Professeur / Professeure documentaliste](20261222a044.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'éducation physique et sportive (EPS)](20261222dd56.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
 - **[Directeur / Directrice de centre de profit](2026122212f6.md)**  
     :material-domain: *FEDERATION DES OEUVRES LAIQUES* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure de mathématiques](202612226df3.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'histoire géographie](20261222f3ef.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'histoire géographie](20261222d341.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'anglais](20261222129e.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Professeur / Professeure d'espagnol](20261221b070.md)**  
     :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -93,6 +66,33 @@ Accédez aux **1176** offres d'emploi actuellement actives sur le territoire.
 
 - **[Agent / Agente de manutention de charges lourdes](202612216753.md)**  
     :material-domain: *NOUMEA ARCHIVES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Attaché commercial / Attachée commerciale tourisme](202612217f2d.md)**  
+    :material-domain: *SPL AGENCE D'ATTRACTIVITE SUD TOURISME* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Moniteur / Monitrice de voile](2026122015be.md)**  
+    :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDI | :material-map-marker-outline: LIFOU
+
+- **[Educateur / Educatrice d'activités sportives](202612205b4a.md)**  
+    :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDD | :material-map-marker-outline: LIFOU
+
+- **[Assistant administratif / Assistante administrative](202612200e24.md)**  
+    :material-domain: *PACIFIKONDUITE* | :material-file-document-outline: CDD | :material-map-marker-outline: MONT-DORE
+
+- **[Commis / Commise de restaurant](202612189fc9.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Barman / Barmaid expert en cocktails](2026121891f9.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Demi-chef / Demi-cheffe de rang](20261218bb6f.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Serveur / Serveuse de restaurant](202612189168.md)**  
+    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Expert / Experte juridique](20261218df06.md)**  
+    :material-domain: *SARETEC OCEANIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
