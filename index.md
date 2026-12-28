@@ -1,8 +1,11 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1167** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1168** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Ouvrier agricole polyvalent / Ouvriére agricole polyvalente en élevage porcin](202612276a0f.md)**  
+    :material-domain: *LETHEZER Steve, Joseph, Alexis, Harry* | :material-file-document-outline: CDD | :material-map-marker-outline: BOULOUPARIS
 
 - **[1 Superviseur de site minier](2026122485c9.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDI | :material-map-marker-outline: nan
@@ -90,9 +93,6 @@ Accédez aux **1167** offres d'emploi actuellement actives sur le territoire.
 
 - **[Serveur / Serveuse de restaurant](202612189168.md)**  
     :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Expert / Experte juridique](20261218df06.md)**  
-    :material-domain: *SARETEC OCEANIE* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
 
 
 
