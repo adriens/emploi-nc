@@ -1,8 +1,26 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1168** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1174** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Story boarder](20261228d87f.md)**  
+    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Chauffeur-livreur / Chauffeuse-livreuse](20261228bf58.md)**  
+    :material-domain: *OTO DIS* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Boucher-charcutier / Bouchére-charcutiére](20261228ae98.md)**  
+    :material-domain: *LOKANA* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
+
+- **[Menuisier / Menuisiére atelier et pose](20261228704d.md)**  
+    :material-domain: *MEUBLES DU PACIFIQUE LTD* | :material-file-document-outline: CDD | :material-map-marker-outline: PAITA
+
+- **[Agent / Agente d'accueil](202612279fd0.md)**  
+    :material-domain: *NIRVANA THAI MASSAGE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Aide-mécanicien / Aide-mécanicienne en montage-assemblage mécanique](202612270fa9.md)**  
+    :material-domain: *MAINTENANCE GENERALE POIDS LOURD* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Ouvrier agricole polyvalent / Ouvriére agricole polyvalente en élevage porcin](202612276a0f.md)**  
     :material-domain: *LETHEZER Steve, Joseph, Alexis, Harry* | :material-file-document-outline: CDD | :material-map-marker-outline: BOULOUPARIS
@@ -75,24 +93,6 @@ Accédez aux **1168** offres d'emploi actuellement actives sur le territoire.
 
 - **[Moniteur / Monitrice de voile](2026122015be.md)**  
     :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDI | :material-map-marker-outline: LIFOU
-
-- **[Educateur / Educatrice d'activités sportives](202612205b4a.md)**  
-    :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDD | :material-map-marker-outline: LIFOU
-
-- **[Assistant administratif / Assistante administrative](202612200e24.md)**  
-    :material-domain: *PACIFIKONDUITE* | :material-file-document-outline: CDD | :material-map-marker-outline: MONT-DORE
-
-- **[Commis / Commise de restaurant](202612189fc9.md)**  
-    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Barman / Barmaid expert en cocktails](2026121891f9.md)**  
-    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Demi-chef / Demi-cheffe de rang](20261218bb6f.md)**  
-    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Serveur / Serveuse de restaurant](202612189168.md)**  
-    :material-domain: *BLUE LAGOON* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 
 
