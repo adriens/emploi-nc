@@ -1,8 +1,23 @@
 # :material-briefcase-search: Emplois en Nouvelle-Calédonie
 
-Accédez aux **1174** offres d'emploi actuellement actives sur le territoire.
+Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
+
+- **[Opérateur / Opératrice de numérisation de documents](20261229c36f.md)**  
+    :material-domain: *NOUMEA ARCHIVES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Assistant administratif / Assistante administrative](202612297fc3.md)**  
+    :material-domain: *STENO* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
+
+- **[Boulanger-viennoisier / Boulangére-viennoisiére](2026122879dd.md)**  
+    :material-domain: *UAKAI BOULANGERIE - PATISSERIE* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
+
+- **[Vendeur / Vendeuse en boulangerie-pétisserie](20261228e955.md)**  
+    :material-domain: *UAKAI BOULANGERIE - PATISSERIE* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
+
+- **[Employé polyvalent / Employée polyvalente de libre-service](20261228eb3e.md)**  
+    :material-domain: *KATOUPANE* | :material-file-document-outline: CDI | :material-map-marker-outline: PAITA
 
 - **[Story boarder](20261228d87f.md)**  
     :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -78,21 +93,6 @@ Accédez aux **1174** offres d'emploi actuellement actives sur le territoire.
 
 - **[Directeur / Directrice de centre de profit](2026122212f6.md)**  
     :material-domain: *FEDERATION DES OEUVRES LAIQUES* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'espagnol](20261221b070.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Adjoint / Adjointe de la direction en hétellerie-restauration](202612215ce5.md)**  
-    :material-domain: *SOCIETE DE RESTAURATION DU PACIFIQUE SUD* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
-
-- **[Agent / Agente de manutention de charges lourdes](202612216753.md)**  
-    :material-domain: *NOUMEA ARCHIVES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Attaché commercial / Attachée commerciale tourisme](202612217f2d.md)**  
-    :material-domain: *SPL AGENCE D'ATTRACTIVITE SUD TOURISME* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Moniteur / Monitrice de voile](2026122015be.md)**  
-    :material-domain: *CENTRE D'ANIMATION NAUTIQUE HNAIPOLË LIFOU* | :material-file-document-outline: CDI | :material-map-marker-outline: LIFOU
 
 
 
