@@ -1,4 +1,52 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+20261230191c,Juriste droit public,1,ACTIVE,K1903,2027-05-03 00:00:00.000+11:00,NOUMEA,CDD,0,6,0,true,,true,false,false,2026-12-30 15:36:02.938+11:00,2026-12-30 15:36:02.938+11:00,Master 2 droit public ou équivalent,"## Mon offre d'emploi
+
+Au sein de la CCI-NC qui accompagne les entreprises et contribue au développement économique de la Nouvelle-Calédonie, vous conseillez et informez les services internes et réalisez des actes juridiques ainsi que la veille.
+
+Sous l’autorité de la directrice des affaires juridiques, vous aurez notamment pour missions de : 
+
+	Conseiller et informer les services internes en matière juridique : accompagner les clients internes et sa hiérarchie sur les questions juridiques (notes, analyses, gestion du précontentieux, etc.), sensibiliser les services aux problématiques juridiques internes (achats, gouvernance, loi informatique et libertés, etc.), mettre à jour les procédures internes et en assurer le contrôle interne, contribuer à la sécurisation des procédures d’achats et de mises en concurrence, contribuer à la mise en conformité à la loi informatique et liberté.
+	Etablir des actes juridiques : contrôler les contrats, rédiger des actes juridiques (contrats, courrier, etc.) en collaboration avec les services, contribuer à l’élaboration d’une base de contrats-types interne, contribuer au secrétariat juridique des Assemblées Générales, etc.
+	Réaliser la veille juridique : réaliser la veille juridique de la direction (JONC, base de données, jurisprudence, etc.), coordonner et accompagner la veille juridique des services (analyse, étude d’impact), alerter sa hiérarchie des risques juridiques dans le cadre de la veille.
+	Contribuer à la gestion des contentieux : être le back-up contentieux de sa hiérarchie
+
+PROFIL 
+-	Master 2 – Droit public ou équivalent
+-	Expérience réussie d’au moins 2 ans en tant que juriste 
+-	Droit public (commande publique, domaine public), droit des transports et droit des contrats
+-	Connaissance du RGPD
+-	Techniques générales juridiques
+-	Connaissance de l’entreprise
+-	Capacité à mener une veille
+-	Capacité rédactionnelle et sens de l’analyse
+-	Confidentialité 
+-	Gestion des priorités et respect des délais
+-	Aisance relationnelle
+
+
+**Les personnes intéressées sont priées d’adresser leur candidature complète (LM + CV à jour) via le site internet www.cci.nc (rubrique recrutement–Offre CCI-NC n°60.26) avant le vendredi 22 janvier 2027 (17 heures).**",,,,,7da89d06-d797-434e-855f-062659cb29d1,0115576001,CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE,ORGANISME CONSULAIRE,CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE,NOUMEA,15 rue de Verdun Centre Ville,,402.0,DE_3_A_5_ANS
+202612304e89,Conducteur / Conductrice de pelle é pneus,1,ACTIVE,F1302,2027-01-04 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,false,,true,false,false,2026-12-30 11:43:33.681+11:00,2026-12-30 11:43:33.681+11:00,,"## Mon offre d'emploi
+
+Je suis un texte libre.",,,,,8f3faa66-1d52-4d9d-9789-bcac75cbfc15,1418532001,SRTP,SOCIETE A RESPONSABILITE LIMITEE (SARL),SRTP,NOUMEA,1 rue Paul Montchovet Baie des Citrons Apt 404 résidence le Sonia,,155.0,DE_3_A_5_ANS
+202612299cf4,Chargé / Chargée d'affaires en électricité,1,ACTIVE,F1135,2026-12-30 10:17:35.111+11:00,NOUMEA,CDI,0,0,0,true,5,false,false,false,2026-12-30 10:17:13.088+11:00,2026-12-30 10:17:13.088+11:00,DUT ou BTS minimum,"## INDEO recrute : Chargé(e) d'affaires, sûreté électronique et réseaux (Nouméa)
+
+Acteur reconnu en Nouvelle-Calédonie dans la sûreté électronique et les infrastructures réseau, INDEO renforce son équipe pour accompagner sa croissance.
+
+### Votre mission
+
+Sous la supervision du responsable d'exploitation, vous pilotez une à deux équipes terrain avec, à terme, leur management complet : suivi des chantiers et des contrats de maintenance, contrôle qualité, DOE et réception des travaux, suivi administratif et financier.
+
+### Votre profil
+
+DUT ou BTS minimum, dans le courant faible, la sécurité électronique ou les réseaux, à l'aise avec les outils informatiques. Les profils juniors motivés sont étudiés : nous vous formons au métier. Permis B indispensable.
+
+### Contrat
+
+CDI, rémunération selon profil et motivation. Poste basé à Nouméa.
+
+### Candidature
+
+Envoyez votre CV à emploi@indeo.nc, objet « Candidature Chargé d'Affaires ».",,,,,a637d786-0a33-490d-9e3b-06273e25ed3f,1544329001,INDEO,SOCIETE A RESPONSABILITE LIMITEE (SARL),INDEO,NOUMEA,11 Route Provinciale Normandie Résidence Ahhenaton Duplex F1 T25,,509907.0,NON_EXIGE
 20261229c36f,Opérateur / Opératrice de numérisation de documents,1,ACTIVE,M1606,2027-01-18 00:00:00.000+11:00,,CDD,0,1,0,false,4,false,false,false,2026-12-29 15:35:46.127+11:00,2026-12-29 15:35:46.127+11:00,,"Vos missions
 •	Préparer les documents avant numérisation : tri, dégrafage, remise à plat
 •	Numériser les documents en respectant les procédures en vigueur
@@ -74,9 +122,6 @@ Vous avez le sens du service et l’énergie pour faire avancer les commandes ? 
 
 Pour candidater, cliquez sur : [je postule !](https://jobs.world.luccasoftware.com/cipac/livreur--preparateur-de-commandes-hf-a8fcb1e6-4b86-42f1-af83-69a9f52ff4b6)",,,,,34de7595-6bb6-442e-a431-b235d48bcdf4,0968263001,OTO DIS,SOCIETE A RESPONSABILITE LIMITEE (SARL),OTO DIS,NOUMEA,5 rue Eiffel Zone Industrielle de Ducos,,527.0,
 20261228ae98,Boucher-charcutier / Bouchére-charcutiére,1,ACTIVE,D1101,2026-01-02 00:00:00.000+11:00,DUMBEA,CDI,0,0,0,false,,false,false,false,2026-12-28 15:01:54.621+11:00,2026-12-28 15:01:54.621+11:00,CAP  OU BP BOUCHERIE,,,,,,472f11a3-a84c-439b-bd8a-ea20cdfa8701,1453679001,LOKANA,SOCIETE A RESPONSABILITE LIMITEE (SARL),LOKANA,DUMBEA,133 avenue des Départs Dumbéa-sur-Mer Centre commercial Les Jardins d'Apogoti,,80.0,
-20261228704d,Menuisier / Menuisiére atelier et pose,1,ACTIVE,H2206,,NOUMEA,CDD,0,0,0,false,4,false,false,false,2026-12-28 12:44:25.674+11:00,2026-12-28 12:44:25.674+11:00,,"## Mon offre d'emploi
-
-Je suis un texte libre.",,,,,fcecf436-95bb-4198-8dff-a0c3c08879dd,1476795001,MEUBLES DU PACIFIQUE LTD,SOCIETE A RESPONSABILITE LIMITEE (SARL),MEUBLES DU PACIFIQUE LTD,PAITA,Lotissement Paddon ZIPAD Lots 17 et 18,,242.0,AU_MOINS_5_ANS
 202612279fd0,Agent / Agente d'accueil,1,ACTIVE,M1601,2027-01-16 00:00:00.000+11:00,NOUMEA,CDD,15,3,0,false,3,true,false,false,2026-12-28 09:42:55.087+11:00,2026-12-28 09:42:55.087+11:00,,,,,,,5f2bf348-e017-4728-b4f8-828ad143ce4b,1591221001,NIRVANA THAI MASSAGE,SOCIETE A RESPONSABILITE LIMITEE (SARL),NIRVANA THAI MASSAGE,NOUMEA,20 rue Marius Archambault Anse Vata,,474.0,
 202612270fa9,Aide-mécanicien / Aide-mécanicienne en montage-assemblage mécanique,1,ACTIVE,H2909,2027-01-04 00:00:00.000+11:00,NOUMEA,CDD,0,1,0,false,,true,false,false,2026-12-28 07:39:06.584+11:00,2026-12-28 07:39:06.584+11:00,,"## Mon offre d'emploi
 
@@ -182,13 +227,6 @@ Rejoignez l'équipage SUDILES et naviguez avec nous.",,,,,6bf1e8ab-edee-4d74-bd5
 l'organisation et aptitude à gérer une classe ; savoir se remettre en question et adapter ses pratique pédagogiques . Permis B souhaité. Logement non fourni. CDD de  5 mois à temps complet. Lieu de travail : Poum",,recrutement@cap-emploi.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers du CAP Emploi à l'adresse suivante : <a href=""mailto:recrutement@cap-emploi.nc?subject=Offre%20ODE%20%23147990%20-%201%20Professeur%20de%20fran%C3%A7ais"">recrutement@cap-emploi.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,K2107,410.0,NON_EXIGE
 20261222c05e,1 Professeur d'histoire géographie et d'enseignement moral et civique,1,ACTIVE,K2107,2027-02-11 11:00:00.000+11:00,POUM,CDD,0,10,0,false,6,false,true,false,2026-12-22 15:40:50.046+11:00,2026-12-22 16:12:57.412+11:00,,"<b>1 Professeur d'histoire-géographie et d'enseignement moral et civique"" (H/F) </b>, sera chargé  d'assurer l'enseignement  des matières aux élèves des cycles 3 et 4 . Licence d'histoire et géographie exigée. Expérience  professionnelle  dans l'enseignement souhaitée. Être en capacité à transmettre les connaissances de manière claire, structurée et adaptée au niveau des élèves  ; sens de l'écoute, empathie et bienveillance envers les apprenants ; sens de
 l'organisation et aptitude à gérer une classe ; savoir se remettre en question et adapter ses pratique pédagogiques . Permis B souhaité. Logement non fourni. CDD à temps partiel . Lieu de travail : Poum",,recrutement@cap-emploi.nc,"Pour toute information complémentaire concernant cette offre d'emploi, vous pouvez contacter les conseillers du CAP Emploi à l'adresse suivante : <a href=""mailto:recrutement@cap-emploi.nc?subject=Offre%20ODE%20%23147991%20-%201%20Professeur%20d%27histoire%20g%C3%A9ographie%20et%20d%27enseignement%20moral%20et%20civique%20%28r%C3%A9f.%20Guichet%2020261222c05e%29"">recrutement@cap-emploi.nc</a>. En cliquant sur ce lien, l'objet de votre message est automatiquement renseigné avec la référence de l'offre. Sinon, merci d'indiquer impérativement le n° de l'offre dans votre message, sans quoi votre demande ne pourra pas être traitée.",ODE,,,,,,,,K2107,410.0,NON_EXIGE
-20261222a982,Professeur / Professeure d'enseignement agricole,1,ACTIVE,K2109,2027-02-12 00:00:00.000+11:00,POUEMBOUT,CDD,17,9,0,true,6,false,false,false,2026-12-22 15:13:26.872+11:00,2026-12-22 15:13:26.872+11:00,Licence en lien avec les enseignements,"## Mon offre d'emploi
-
-Enseignement de la **Physique-Chimie + Informatique** à des classes de l'Enseignement Agricole. CDD 1 an. Temps partiel 90%, soit 16,2 heures de cours hebdo.",,,,,201af52d-8dac-482c-9152-87773b96cf2c,0634873001,DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT,ADMINISTRATION DE L'ETAT,DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT,NOUMEA,209 rue Auguste Bénébig Magenta,,412.0,ENTRE_1_ET_2_ANS
-2026122280e5,Professeur / Professeure d'enseignement agricole,1,ACTIVE,K2109,2027-02-12 00:00:00.000+11:00,POUEMBOUT,CDD,17,9,0,true,6,false,false,false,2026-12-22 15:04:23.691+11:00,2026-12-22 15:04:23.691+11:00,"Licence dans le domaine de l'informatique, du numérique ou du multimédia","## Mon offre d'emploi
-
-Enseignement des **Technologies de l'Informatique et du Multimédia (TIM)** à des classes de l'Enseignement Agricole. En dehors des heures de face-à-face pédagogique avec les élèves, le professeur de TIM **assume des missions d’animation numérique et de pilotage du système d’information (SI)** au sein de l'établissement.
-CDD 1 an. Temps partiel 60%, soit 10,8 heures hebdo.",,,,,201af52d-8dac-482c-9152-87773b96cf2c,0634873001,DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT,ADMINISTRATION DE L'ETAT,DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT,NOUMEA,209 rue Auguste Bénébig Magenta,,412.0,MOINS_1_AN
 202612225c51,Professeur / Professeure d'enseignement agricole,1,ACTIVE,K2109,2027-03-01 00:00:00.000+11:00,POUEMBOUT,CDD,17,9,0,true,6,true,true,true,2026-12-22 14:48:58.202+11:00,2026-12-22 14:48:58.202+11:00,Licence SES-G,"## Mon offre d'emploi
 
 Enseignement des **Sciences Economiques & Sociales et Gestion de l'Entreprise** à des classes de l'Enseignement Agricole. CDD 9,5 mois. Temps complet 100%, soit 18 heures de cours hebdo.",,,,,201af52d-8dac-482c-9152-87773b96cf2c,0634873001,DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT,ADMINISTRATION DE L'ETAT,DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT,NOUMEA,209 rue Auguste Bénébig Magenta,,412.0,DE_3_A_5_ANS
@@ -8788,7 +8826,7 @@ Ce poste, basé à Koné, nécessite des déplacements fréquents sur le secteur
 
 Les candidatures (CV + lettre de motivation) sont à adresser 
 à recrutement@groupama-gan.nc",,,,,a2a038b7-f9ea-4827-97d4-eb596f0051c0,0415513001,GAN OUTRE MER IARD SA,SOCIETE ANONYME (SA),GAN OUTRE MER IARD SA,NOUMEA,30 route de la Baie des Dames Zone industrielle de Ducos Immeuble Le Centre,,,
-202608187b52,Technicien / Technicienne d'installation en courants faibles,1,ACTIVE,I1307,2026-08-18 15:46:47.939+11:00,,CDI,0,0,0,false,,true,false,false,2026-08-18 15:46:30.583+11:00,2026-08-18 15:46:30.583+11:00,,,,,,,a637d786-0a33-490d-9e3b-06273e25ed3f,1544329001,INDEO,SOCIETE A RESPONSABILITE LIMITEE (SARL),INDEO,NOUMEA,11 Route Provinciale Normandie Résidence Ahhenaton Duplex F1 T25,,,
+202608187b52,Technicien / Technicienne d'installation en courants faibles,1,ACTIVE,I1307,2026-08-18 15:46:47.939+11:00,,CDI,0,0,0,false,,true,false,false,2026-08-18 15:46:30.583+11:00,2026-08-18 15:46:30.583+11:00,,,,,,,a637d786-0a33-490d-9e3b-06273e25ed3f,1544329001,INDEO,SOCIETE A RESPONSABILITE LIMITEE (SARL),INDEO,NOUMEA,11 Route Provinciale Normandie Résidence Ahhenaton Duplex F1 T25,,316.0,ENTRE_1_ET_2_ANS
 20260818101c,Chargé / Chargée d'affaires en efficacité énergétique,1,ACTIVE,F1113,2026-10-01 00:00:00.000+11:00,NOUMEA,CDD,0,18,0,false,5,true,false,false,2026-08-18 13:05:07.898+11:00,2026-08-18 13:05:07.898+11:00,Bac +2 minimum dans les domaines de l’énergie,"**Détails de l’offre :**
 Etablissement public administratif de la Nouvelle-Calédonie, l’Agence Calédonienne de l’énergie (ACE) a été créée par délibération du Congrès n°222 du 12 janvier 2017. Elle a pour objet de concourir à la mise en œuvre du schéma pour la transition énergétique et de contribuer au développement du système électrique, de promouvoir l’utilisation rationnelle de l’énergie et le développement des énergies renouvelables.
 
@@ -12054,7 +12092,7 @@ Pour postuler, adressez votre candidature (CV, lettre de motivation) sur notre p
 En cas de besoin, prendre contact sur l’adresse mail suivante james.bahri@engie.com",,,,,d77fb1ab-187d-4155-ab42-618d81905ffc,0076927001,ENGIE PACIFIQUE INFORMATIQUE,SOCIETE PAR ACTIONS SIMPLIFIEE (SAS),ENGIE PACIFIQUE INFORMATIQUE,NOUMEA,15 rue Jean Chalier PK 4,,,
 202606296f60,Agent / Agente de transit maritime,1,ACTIVE,N1202,2026-06-29 15:19:27.312+11:00,NOUMEA,CDI,0,0,0,true,5,false,false,false,2026-06-29 11:19:12.780+11:00,2026-06-29 11:19:12.780+11:00,Commerce International / Transport international,"Recherche un agent de transit maritime, minimum 2 ans d'expérience réussie. Connaissances techniques du métier + bon relationnel client",,,,,ef8715b7-c0a2-4cf9-870b-d4da99eeb7a1,0046706001,GEODIS FF NOUVELLE-CALEDONIE,SOCIETE PAR ACTIONS SIMPLIFIEE (SAS),GEODIS FF NOUVELLE-CALEDONIE,NOUMEA,12 rue des Transitaires Zone Portuaire Hall des Transitaires,,,
 202606299c88,Technicien / Technicienne en maintenance automobile,1,ACTIVE,I1604,2026-06-29 00:00:00.000+11:00,DUMBEA,ALTERNANCE,0,18,1,true,4,false,false,false,2026-06-29 11:17:46.469+11:00,2026-06-29 11:17:46.469+11:00,,,,,,,ae7c74e6-2cd0-4f03-a1d0-0416a17a733d,1490762001,M2TR,SOCIETE A RESPONSABILITE LIMITEE UNIPERSONNELLE (SARLU),M2TR,PAITA,PETROGLYPHES  RESIDENCE HELIOPOLIS,,,
-20260628fd89,Administrateur / Administratrice systémes et réseaux,1,ACTIVE,M1801,2026-06-29 09:25:51.813+11:00,,CDI,0,0,0,true,5,true,false,false,2026-06-29 09:25:46.948+11:00,2026-06-29 09:25:46.948+11:00,BTS,"INDEO est un intégrateur spécialisé en sûreté électronique et technologies (vidéoprotection, contrôle d'accès, infrastructure réseau, étiquettes électroniques de gondole). Nous opérons en Nouvelle-Calédonie et en Polynésie française pour des clients majeurs : établissements pénitentiaires, grande distribution, stations-service, collectivités, police municipale.",,,,,a637d786-0a33-490d-9e3b-06273e25ed3f,1544329001,INDEO,SOCIETE A RESPONSABILITE LIMITEE (SARL),INDEO,NOUMEA,11 Route Provinciale Normandie Résidence Ahhenaton Duplex F1 T25,,,
+20260628fd89,Administrateur / Administratrice systémes et réseaux,1,ACTIVE,M1801,2026-06-29 09:25:51.813+11:00,,CDI,0,0,0,true,5,true,false,false,2026-06-29 09:25:46.948+11:00,2026-06-29 09:25:46.948+11:00,BTS,"INDEO est un intégrateur spécialisé en sûreté électronique et technologies (vidéoprotection, contrôle d'accès, infrastructure réseau, étiquettes électroniques de gondole). Nous opérons en Nouvelle-Calédonie et en Polynésie française pour des clients majeurs : établissements pénitentiaires, grande distribution, stations-service, collectivités, police municipale.",,,,,a637d786-0a33-490d-9e3b-06273e25ed3f,1544329001,INDEO,SOCIETE A RESPONSABILITE LIMITEE (SARL),INDEO,NOUMEA,11 Route Provinciale Normandie Résidence Ahhenaton Duplex F1 T25,,490.0,
 202606286514,Chargé d'affaires technico-commercial / Chargée d'affaires technico-commerciale,1,ACTIVE,D1407,,,CDI,0,0,0,false,,false,false,false,2026-06-29 07:50:56.259+11:00,2026-06-29 07:50:56.259+11:00,,,,,,,def399d4-a44b-4a5e-8b81-8ec10f13fb0f,0803585001,INTER INVEST OUTRE MER,SOCIETE A RESPONSABILITE LIMITEE (SARL),INTER INVEST OUTRE MER,NOUMEA,7 rue Fulton Zone Industrielle de Ducos IMMEUBLE LE FULTON,,,
 2026062633f2,Employé polyvalent / Employée polyvalente de libre-service,1,ACTIVE,D1507,2026-07-01 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,false,4,true,false,false,2026-06-27 07:56:14.157+11:00,2026-06-27 07:56:14.157+11:00,,"## Mon offre d'emploi
 
