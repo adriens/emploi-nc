@@ -4,6 +4,15 @@ Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
 
+- **[Juriste droit public](20261230191c.md)**  
+    :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Conducteur / Conductrice de pelle é pneus](202612304e89.md)**  
+    :material-domain: *SRTP* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
+- **[Chargé / Chargée d'affaires en électricité](202612299cf4.md)**  
+    :material-domain: *INDEO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
 - **[Opérateur / Opératrice de numérisation de documents](20261229c36f.md)**  
     :material-domain: *NOUMEA ARCHIVES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
@@ -27,9 +36,6 @@ Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 - **[Boucher-charcutier / Bouchére-charcutiére](20261228ae98.md)**  
     :material-domain: *LOKANA* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
-
-- **[Menuisier / Menuisiére atelier et pose](20261228704d.md)**  
-    :material-domain: *MEUBLES DU PACIFIQUE LTD* | :material-file-document-outline: CDD | :material-map-marker-outline: PAITA
 
 - **[Agent / Agente d'accueil](202612279fd0.md)**  
     :material-domain: *NIRVANA THAI MASSAGE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
@@ -72,12 +78,6 @@ Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 - **[1 Professeur d'histoire géographie et d'enseignement moral et civique](20261222c05e.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Professeur / Professeure d'enseignement agricole](20261222a982.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Professeur / Professeure d'enseignement agricole](2026122280e5.md)**  
-    :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
 - **[Professeur / Professeure d'enseignement agricole](202612225c51.md)**  
     :material-domain: *DIRECTION DU SERVICE D'ETAT DE L'AGRICULTURE DE LA FORET ET DE L'ENVIRONNEMENT* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
