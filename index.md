@@ -4,6 +4,12 @@ Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 ## :material-clock-fast: Dernières publications
 
+- **[Responsable des ventes](20261231d687.md)**  
+    :material-domain: *S.H SARL* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
+
+- **[Copilote d'aéronef](2026123001f6.md)**  
+    :material-domain: *LOCAVIA NOUMEA - AIR ALIZE- AIR GEKKO* | :material-file-document-outline: CDI | :material-map-marker-outline: NOUMEA
+
 - **[Juriste droit public](20261230191c.md)**  
     :material-domain: *CHAMBRE DE COMMERCE ET D'INDUSTRIE DE NOUVELLE-CALEDONIE* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
 
@@ -15,9 +21,6 @@ Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 - **[Opérateur / Opératrice de numérisation de documents](20261229c36f.md)**  
     :material-domain: *NOUMEA ARCHIVES* | :material-file-document-outline: CDD | :material-map-marker-outline: NOUMEA
-
-- **[Assistant administratif / Assistante administrative](202612297fc3.md)**  
-    :material-domain: *STENO* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
 
 - **[Boulanger-viennoisier / Boulangére-viennoisiére](2026122879dd.md)**  
     :material-domain: *UAKAI BOULANGERIE - PATISSERIE* | :material-file-document-outline: CDI | :material-map-marker-outline: DUMBEA
@@ -90,9 +93,6 @@ Accédez aux **1179** offres d'emploi actuellement actives sur le territoire.
 
 - **[Agent de surveillance scolaire et de restauration](2026122270ab.md)**  
     :material-domain: *nan* | :material-file-document-outline: CDD | :material-map-marker-outline: nan
-
-- **[Directeur / Directrice de centre de profit](2026122212f6.md)**  
-    :material-domain: *FEDERATION DES OEUVRES LAIQUES* | :material-file-document-outline: nan | :material-map-marker-outline: NOUMEA
 
 
 

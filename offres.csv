@@ -1,4 +1,66 @@
 uuid,titre,nb_postes,statut,rome_code,date_debut,ville,type_contrat,nb_jours_contrat,nb_mois_contrat,nb_annees_contrat,diplome_obligatoire,niveau_etude,region_sud,region_nord,region_ile,created_at,updated_at,diplome,description,telephone,email,source,source_id,employer_id,ridet,designation,forme_juridique,enseigne,ville_physique,adresse_physique,rome_code_v3,code_ogr,experience
+20261231d687,Responsable des ventes,1,ACTIVE,D1406,2026-12-31 12:48:13.481+11:00,NOUMEA,CDD,0,6,0,false,4,true,false,false,2026-12-31 12:47:48.631+11:00,2026-12-31 12:47:48.631+11:00,,"# SAINT-HONORÉ RECRUTE
+
+## Responsable des ventes et du réseau de boutiques (H/F)
+
+📍 Nouméa – Nouvelle-Calédonie\
+📄 CDD de 6 mois, avec possibilité d’évolution vers un CDI selon les compétences démontrées.
+
+Dans le cadre de la structuration et de l'optimisation de notre réseau de boulangeries-pâtisseries, nous recherchons un(e) responsable des ventes capable d'assurer le pilotage opérationnel de nos boutiques, l'encadrement des équipes et le suivi de leurs performances.
+
+Rattaché(e) directement à la direction, vous serez garant(e) du bon fonctionnement quotidien de nos points de vente.
+
+### Vos principales missions
+
+**Management et gestion du personnel**
+
+- Encadrer, accompagner et dynamiser les équipes de vente.
+- Élaborer et optimiser les plannings.
+- Gérer les absences, les remplacements et les besoins en personnel.
+- Participer au recrutement, à l'intégration et à la formation des collaborateurs.
+- Veiller au respect des consignes, des procédures internes et de la discipline.
+
+**Organisation et gestion des boutiques**
+
+- Assurer le suivi opérationnel quotidien des points de vente.
+- Contrôler la mise en place, la présentation et l'approvisionnement des vitrines.
+- Optimiser l'aménagement des espaces de vente et la mise en valeur des produits.
+- Superviser les achats, les commandes, les stocks et les inventaires.
+- Assurer la coordination entre les équipes de production et de vente.
+- Veiller au bon entretien des boutiques et des équipements.
+
+**Suivi commercial et performance économique**
+
+- Analyser les chiffres d'affaires et les indicateurs de performance.
+- Maîtriser les pertes, les invendus et le gaspillage.
+- Optimiser les coûts de fonctionnement et les besoins en personnel.
+- Superviser la gestion des caisses et contrôler les écarts.
+- Veiller à la bonne application de la politique commerciale.
+- Garantir la qualité de l'accueil et la satisfaction de notre clientèle.
+- Proposer des actions d'amélioration continue et assurer un reporting régulier auprès de la direction.
+
+**Hygiène, qualité et sécurité**
+
+- Garantir le respect des normes d'hygiène et de sécurité alimentaire.
+- Contrôler la traçabilité des produits et le respect de la chaîne du froid.
+- Veiller à la propreté des locaux et à l'application des protocoles de nettoyage.
+
+### Profil recherché
+
+- Expérience significative en management et en gestion de points de vente, idéalement multisites.
+- Excellentes capacités d'organisation et de gestion des priorités.
+- Leadership naturel, rigueur, autonomie et réactivité.
+- Capacité à prendre des décisions et à gérer les imprévus.
+- Maîtrise des outils informatiques et des tableaux de suivi.
+- Sensibilité à la maîtrise des coûts et à la rentabilité.
+- Permis B indispensable en raison des déplacements entre les boutiques.
+
+Nous recherchons avant tout **une personne de terrain**, investie, capable de fédérer ses équipes, de faire respecter les procédures et d'accompagner durablement la direction dans la structuration de son réseau.
+
+Vous aimez les responsabilités, les challenges et le management opérationnel ? Rejoignez-nous !
+
+📩 Merci de nous transmettre votre CV accompagné d'une lettre de motivation.",,,,,0cb2bd73-0854-4cb9-b56f-8a1223853663,1255041001,S.H SARL,SOCIETE EN NOM COLLECTIF (SNC),S.H SARL,NOUMEA,1 rue Jean-François Cherrier Aérodrome,,107.0,DE_3_A_5_ANS
+2026123001f6,Copilote d'aéronef,1,ACTIVE,N2102,2027-01-02 00:00:00.000+11:00,NOUMEA,CDI,0,0,0,false,4,true,false,false,2026-12-31 08:58:28.683+11:00,2026-12-31 08:58:28.683+11:00,,,,,,,631189fa-5c30-4b2b-9913-7d177f68c810,0450544001,LOCAVIA NOUMEA - AIR ALIZE- AIR GEKKO,SOCIETE PAR ACTIONS SIMPLIFIEE (SAS),LOCAVIA NOUMEA - AIR ALIZE- AIR GEKKO,NOUMEA,1 rue Henri Martinet Aérodrome  Aérodrome de Magenta,,511.0,
 20261230191c,Juriste droit public,1,ACTIVE,K1903,2027-05-03 00:00:00.000+11:00,NOUMEA,CDD,0,6,0,true,,true,false,false,2026-12-30 15:36:02.938+11:00,2026-12-30 15:36:02.938+11:00,Master 2 droit public ou équivalent,"## Mon offre d'emploi
 
 Au sein de la CCI-NC qui accompagne les entreprises et contribue au développement économique de la Nouvelle-Calédonie, vous conseillez et informez les services internes et réalisez des actes juridiques ainsi que la veille.
@@ -61,7 +123,6 @@ Votre profil
 •	Une première expérience en numérisation, saisie ou classement est appréciée
 
 Merci d’adresser votre CV et quelques lignes de motivation à l'adresse: contact-noumea@agsrm.com avant le 10 janvier 2026",,,,,9f027117-c0fb-4868-98bf-67b22b4b3d72,0478578001,NOUMEA ARCHIVES,SOCIETE A RESPONSABILITE LIMITEE (SARL),NOUMEA ARCHIVES,NOUMEA,44 avenue de la Baie de Koutio Zone Industrielle de Ducos,,479.0,
-202612297fc3,Assistant administratif / Assistante administrative,1,ACTIVE,M1607,2027-01-04 00:00:00.000+11:00,NOUMEA,,0,0,0,false,SANS_DIPLOME,false,false,false,2026-12-29 15:00:46.642+11:00,2026-12-29 15:00:46.642+11:00,,Gestion administratives diverses,,,,,b25892ce-9e3e-47d1-a88a-fb411e9c3ff6,1683069001,STENO,SOCIETE A RESPONSABILITE LIMITEE (SARL),STENO,NOUMEA,30 rue Duquesne  Résidence Maceva Appt 208,,480.0,
 2026122879dd,Boulanger-viennoisier / Boulangére-viennoisiére,1,ACTIVE,D1102,2027-01-04 00:00:00.000+11:00,DUMBEA,CDI,0,0,0,false,,false,false,false,2026-12-29 10:00:40.603+11:00,2026-12-29 10:00:40.603+11:00,,,,,,,bf4727dd-712b-49f4-a328-f88dd92a1099,1663608001,UAKAI BOULANGERIE - PATISSERIE,SOCIETE A RESPONSABILITE LIMITEE (SARL),UAKAI BOULANGERIE - PATISSERIE,DUMBEA,22 rue Jacques-Yves Cousteau,,81.0,ENTRE_1_ET_2_ANS
 20261228e955,Vendeur / Vendeuse en boulangerie-pétisserie,1,ACTIVE,D1106,2027-01-04 00:00:00.000+11:00,DUMBEA,CDI,0,0,0,false,4,true,false,false,2026-12-29 09:57:59.587+11:00,2026-12-29 09:57:59.587+11:00,,"## Offre d'emploi
 
@@ -295,19 +356,6 @@ Perspective : Évolution vers le poste de Directeur du restaurant.
 Vous souhaitez vous investir dans un établissement reconnu et relever un nouveau challenge professionnel ?
 
 Adressez-nous votre CV et votre candidature !",,,,,9c586877-213e-40d6-a7e1-c323367e732e,0737007001,SOCIETE DE RESTAURATION DU PACIFIQUE SUD,SOCIETE A RESPONSABILITE LIMITEE (SARL),SOCIETE DE RESTAURATION DU PACIFIQUE SUD,NOUMEA,134 Promenade Roger Laroque Anse Vata,,191.0,
-202612216753,Agent / Agente de manutention de charges lourdes,1,ACTIVE,N1105,2027-01-11 00:00:00.000+11:00,NOUMEA,CDD,0,2,0,false,3,false,false,false,2026-12-22 08:16:06.472+11:00,2026-12-22 08:16:06.472+11:00,,"Entreprise de services implantée à Nouméa, nous renforçons temporairement notre équipe logistique. Nous recherchons un manutentionnaire très rigoureux, autonome et respecteux. Discrétion obligatoire.
-
-Vos missions:
-•	Manutention de carton
-•	Pointage et contrôle de correspondance pour garantir la tracabilité des cartons
-•	Mise en palette
-•	Manutention ( démontage et entreposage d'étgaères)
-•	Signaler chaque anomalie le jour même et remettre un compte rendu en fin de journée.
-
-Selon l’avancement du travail, vous pourrez aussi aider l’équipe logistique et archives dans ses activités quotidiennes, sur nos sites ou chez nos clients.
-
-CDD de 2 mois renouvelables
-Contact mail : contact-noumea@agsrm.com",,,,,9f027117-c0fb-4868-98bf-67b22b4b3d72,0478578001,NOUMEA ARCHIVES,SOCIETE A RESPONSABILITE LIMITEE (SARL),NOUMEA ARCHIVES,NOUMEA,44 avenue de la Baie de Koutio Zone Industrielle de Ducos,,504.0,DE_3_A_5_ANS
 202612217f2d,Attaché commercial / Attachée commerciale tourisme,1,ACTIVE,D1402,2026-12-28 00:00:00.000+11:00,NOUMEA,CDD,0,6,0,false,5,true,false,false,2026-12-21 14:20:12.523+11:00,2026-12-21 14:20:12.523+11:00,,"**Chargé(e) d'animation du réseau B2B**
 
 Au sein du pôle commercialisation, le/la chargé(e) d'animation du réseau B2B est le relais de proximité entre les prestataires touristiques et Sud Tourisme. Il/elle anime le réseau des prestataires partenaires de la marketplace et les accompagne au quotidien, sur le terrain, pour développer leurs ventes en ligne et enrichir l'offre commercialisée par l'agence.
